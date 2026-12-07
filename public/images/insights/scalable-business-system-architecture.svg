@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Designing Scalable Business Management Systems">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1528"/>
+      <stop offset="55%" stop-color="#0f1f3a"/>
+      <stop offset="100%" stop-color="#0c172b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+    </pattern>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="5" fill="#4f46e5"/>
+
+  <!-- Left Editorial Metadata -->
+  <g>
+    <!-- Publication badge -->
+    <rect x="68" y="64" width="34" height="34" rx="9" fill="#4f46e5"/>
+    <text x="85" y="87" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="14" font-weight="800">JM</text>
+    <text x="114" y="80" fill="#f8fafc" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="15" font-weight="700">Engineering Insights</text>
+    <text x="114" y="97" fill="#94a3b8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">johnmfula.com</text>
+
+    <!-- Category pill -->
+    <rect x="68" y="138" width="237.5" height="34" rx="17" fill="rgba(79,70,229,0.22)" stroke="#4f46e5" stroke-opacity="0.5"/>
+    <circle cx="88" cy="155" r="4" fill="#4f46e5"/>
+    <text x="102" y="160" fill="#e2e8f0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="0.6">SOFTWARE ARCHITECTURE</text>
+
+    <!-- Headline & subtitle -->
+    <text x="68" y="238" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Designing Scalable</text>
+    <text x="68" y="292" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Business Management</text>
+    <text x="68" y="346" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Systems</text>
+    <text x="68" y="414" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="400">Layered architecture, RBAC, audit trails,</text>
+    <text x="68" y="442" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="400">observability, and reliability.</text>
+
+    <!-- Author footer strip -->
+    <line x1="68" y1="534" x2="540" y2="534" stroke="rgba(148,163,184,0.2)" stroke-width="1"/>
+    <text x="68" y="566" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">By John Mfula</text>
+    <text x="184" y="566" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="15">•</text>
+    <text x="200" y="566" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14">Software Engineer &amp; Technology Consultant</text>
+  </g>
+
+  <!-- Right Conceptual Enterprise Illustration -->
+  <g transform="translate(615, 68)" filter="url(#cardShadow)">
+    
+      <rect width="520" height="494" rx="20" fill="#ffffff"/>
+      <text x="28" y="40" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">Layered Enterprise Application Stack</text>
+      <line x1="28" y1="56" x2="492" y2="56" stroke="#e2e8f0"/>
+
+      
+      <g transform="translate(28, 72)">
+        <line x1="232" y1="62" x2="232" y2="80" stroke="#94a3b8" stroke-width="2"/>
+        <rect width="464" height="62" rx="14" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.35"/>
+        <rect x="0" y="0" width="8" height="62" rx="4" fill="#0284c7"/>
+        <text x="24" y="25" fill="#0284c7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">CLIENT LAYER</text>
+        <text x="24" y="46" fill="#0f172a" font-family="Inter, sans-serif" font-size="13" font-weight="600">Web Portal, Admin Console &amp; Mobile Apps</text>
+      </g>
+      <g transform="translate(28, 152)">
+        <line x1="232" y1="62" x2="232" y2="80" stroke="#94a3b8" stroke-width="2"/>
+        <rect width="464" height="62" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.35"/>
+        <rect x="0" y="0" width="8" height="62" rx="4" fill="#2563eb"/>
+        <text x="24" y="25" fill="#2563eb" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">API GATEWAY & AUTH</text>
+        <text x="24" y="46" fill="#0f172a" font-family="Inter, sans-serif" font-size="13" font-weight="600">HTTPS, Rate Limits, JWT/Session &amp; RBAC Guards</text>
+      </g>
+      <g transform="translate(28, 232)">
+        <line x1="232" y1="62" x2="232" y2="80" stroke="#94a3b8" stroke-width="2"/>
+        <rect width="464" height="62" rx="14" fill="#eef2ff" stroke="#4f46e5" stroke-opacity="0.35"/>
+        <rect x="0" y="0" width="8" height="62" rx="4" fill="#4f46e5"/>
+        <text x="24" y="25" fill="#4f46e5" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">DOMAIN & BUSINESS LOGIC</text>
+        <text x="24" y="46" fill="#0f172a" font-family="Inter, sans-serif" font-size="13" font-weight="600">Modular Services: ERP, Inventory, HR, Billing</text>
+      </g>
+      <g transform="translate(28, 312)">
+        <line x1="232" y1="62" x2="232" y2="80" stroke="#94a3b8" stroke-width="2"/>
+        <rect width="464" height="62" rx="14" fill="#ecfdf5" stroke="#059669" stroke-opacity="0.35"/>
+        <rect x="0" y="0" width="8" height="62" rx="4" fill="#059669"/>
+        <text x="24" y="25" fill="#059669" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ASYNC JOBS & AUDIT LOG</text>
+        <text x="24" y="46" fill="#0f172a" font-family="Inter, sans-serif" font-size="13" font-weight="600">Email Notifications, Reports, Immutable Audit Trail</text>
+      </g>
+      <g transform="translate(28, 392)">
+        
+        <rect width="464" height="62" rx="14" fill="#f1f5f9" stroke="#0f172a" stroke-opacity="0.35"/>
+        <rect x="0" y="0" width="8" height="62" rx="4" fill="#0f172a"/>
+        <text x="24" y="25" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">DATA & RECOVERY LAYER</text>
+        <text x="24" y="46" fill="#0f172a" font-family="Inter, sans-serif" font-size="13" font-weight="600">Relational DB (ACID), Indexes, Automated Backups</text>
+      </g>
+    
+  </g>
+</svg>

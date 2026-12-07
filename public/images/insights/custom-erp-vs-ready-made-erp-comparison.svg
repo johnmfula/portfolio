@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Custom ERP vs Ready-Made ERP Comparison">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1528"/>
+      <stop offset="55%" stop-color="#0f1f3a"/>
+      <stop offset="100%" stop-color="#0c172b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+    </pattern>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="5" fill="#2563eb"/>
+
+  <!-- Left Editorial Metadata -->
+  <g>
+    <!-- Publication badge -->
+    <rect x="68" y="64" width="34" height="34" rx="9" fill="#2563eb"/>
+    <text x="85" y="87" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="14" font-weight="800">JM</text>
+    <text x="114" y="80" fill="#f8fafc" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="15" font-weight="700">Engineering Insights</text>
+    <text x="114" y="97" fill="#94a3b8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">johnmfula.com</text>
+
+    <!-- Category pill -->
+    <rect x="68" y="138" width="247" height="34" rx="17" fill="rgba(37,99,235,0.18)" stroke="#2563eb" stroke-opacity="0.5"/>
+    <circle cx="88" cy="155" r="4" fill="#2563eb"/>
+    <text x="102" y="160" fill="#e2e8f0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="0.6">BUSINESS SYSTEMS &amp; ERP</text>
+
+    <!-- Headline & subtitle -->
+    <text x="68" y="238" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Custom ERP vs Ready-Made</text>
+    <text x="68" y="292" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">ERP Comparison</text>
+    <text x="68" y="360" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="400">Weighing control, scalability, ownership,</text>
+    <text x="68" y="388" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="400">and cost before investing.</text>
+
+    <!-- Author footer strip -->
+    <line x1="68" y1="534" x2="540" y2="534" stroke="rgba(148,163,184,0.2)" stroke-width="1"/>
+    <text x="68" y="566" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">By John Mfula</text>
+    <text x="184" y="566" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="15">•</text>
+    <text x="200" y="566" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14">Software Engineer &amp; Technology Consultant</text>
+  </g>
+
+  <!-- Right Conceptual Enterprise Illustration -->
+  <g transform="translate(615, 68)" filter="url(#cardShadow)">
+    
+      <rect width="520" height="494" rx="20" fill="#ffffff"/>
+      <text x="28" y="42" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">Architecture Decision Matrix</text>
+      <line x1="28" y1="58" x2="492" y2="58" stroke="#e2e8f0"/>
+
+      <!-- Left Card: Custom ERP -->
+      <rect x="28" y="78" width="222" height="384" rx="16" fill="#0f172a"/>
+      <rect x="44" y="96" width="108" height="24" rx="12" fill="rgba(37,99,235,0.28)"/>
+      <text x="98" y="112" text-anchor="middle" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">CUSTOM ERP</text>
+      <text x="44" y="148" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700">Tailored Architecture</text>
+
+      <rect x="44" y="172" width="190" height="44" rx="10" fill="rgba(255,255,255,0.06)"/>
+      <text x="58" y="199" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">✓ Built for exact workflows</text>
+
+      <rect x="44" y="228" width="190" height="44" rx="10" fill="rgba(255,255,255,0.06)"/>
+      <text x="58" y="255" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">✓ Full IP &amp; data ownership</text>
+
+      <rect x="44" y="284" width="190" height="44" rx="10" fill="rgba(255,255,255,0.06)"/>
+      <text x="58" y="311" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">✓ Zero per-seat license lock</text>
+
+      <rect x="44" y="340" width="190" height="44" rx="10" fill="rgba(255,255,255,0.06)"/>
+      <text x="58" y="367" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">✓ Deep API &amp; payment hooks</text>
+
+      <rect x="44" y="402" width="190" height="38" rx="10" fill="#2563eb"/>
+      <text x="139" y="426" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="12" font-weight="700">Higher Upfront • Full Fit</text>
+
+      <!-- Right Card: Off-the-Shelf -->
+      <rect x="270" y="78" width="222" height="384" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+      <rect x="286" y="96" width="124" height="24" rx="12" fill="#e2e8f0"/>
+      <text x="348" y="112" text-anchor="middle" fill="#334155" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">READY-MADE</text>
+      <text x="286" y="148" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700">Packaged SaaS Suite</text>
+
+      <rect x="286" y="172" width="190" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="300" y="199" fill="#334155" font-family="Inter, sans-serif" font-size="13">• Fast initial deployment</text>
+
+      <rect x="286" y="228" width="190" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="300" y="255" fill="#334155" font-family="Inter, sans-serif" font-size="13">• Standardised modules</text>
+
+      <rect x="286" y="284" width="190" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="300" y="311" fill="#334155" font-family="Inter, sans-serif" font-size="13">• Recurring per-user fees</text>
+
+      <rect x="286" y="340" width="190" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="300" y="367" fill="#334155" font-family="Inter, sans-serif" font-size="13">• Limited custom logic</text>
+
+      <rect x="286" y="402" width="190" height="38" rx="10" fill="#e2e8f0"/>
+      <text x="381" y="426" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-size="12" font-weight="700">Quick Start • Fixed Rules</text>
+    
+  </g>
+</svg>

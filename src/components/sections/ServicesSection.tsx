@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Code2,
   GraduationCap,
+  Layers,
   Megaphone,
   Smartphone,
   Webhook,
@@ -10,9 +11,9 @@ import {
 import { SERVICES_LIST } from '@/data/portfolioData';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Reveal } from '@/components/ui/Reveal';
-import { scrollToSection } from '@/utils/scroll';
 
 const serviceIconMap = {
+  layers: Layers,
   code: Code2,
   smartphone: Smartphone,
   webhook: Webhook,
@@ -56,7 +57,7 @@ export function ServicesSection() {
 
                   <h3 className="mt-5 font-display text-xl font-bold text-ink">
                     <Link
-                      to={`/services/${service.slug}`}
+                      to={`/services/${service.slug}/`}
                       className="transition hover:text-accent"
                     >
                       {service.title}
@@ -80,19 +81,18 @@ export function ServicesSection() {
 
                   <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-5">
                     <Link
-                      to={`/services/${service.slug}`}
+                      to={`/services/${service.slug}/`}
                       className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition hover:text-emerald-300"
                     >
                       Explore Service
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
-                    <button
-                      type="button"
-                      onClick={() => scrollToSection('contact')}
+                    <Link
+                      to="/consultation/"
                       className="text-xs font-medium text-ink-muted transition hover:text-ink"
                     >
                       Request Quote
-                    </button>
+                    </Link>
                   </div>
                 </article>
               </Reveal>

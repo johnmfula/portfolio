@@ -1,99 +1,63 @@
-# John Mfula — Software Engineer Portfolio
+# John Mfula — Portfolio & Engineering Insights Publication
 
-Modern, high-performance static portfolio built with **React 19**, **Vite 6**, **TypeScript**, **Tailwind CSS 4**, **Framer Motion**, and **Lucide React**, engineered specifically for **GitHub Pages** static hosting (supporting both repository subpaths and custom domains).
+Production-ready static portfolio, **Engineering Insights** software engineering publication (15 full-length guides & tutorials), and client acquisition platform built with **React 19**, **Vite 6**, **TypeScript**, **Tailwind CSS 4**, **Framer Motion**, and **Lucide React** for **GitHub Pages** (`https://johnmfula.com/`).
 
-## Architecture & Highlights
+## Key Capabilities
 
-- **100% Static Architecture**: No backend server, SSR, or database required. Builds cleanly to a self-contained `dist/` directory.
-- **GitHub Pages Ready**:
-  - Uses relative Vite asset base (`./`) by default (overridable via `VITE_BASE_PATH`) so all CSS, JS, images, and favicons load cleanly under `https://<username>.github.io/<repo>/` and custom domains like `https://johnmfula.com/`.
-  - Uses React Router `HashRouter` (`#/projects/...`, `#/services/...`) so route refreshes and deep links never return GitHub Pages 404 errors.
-- **Code Splitting & Performance**: Lazy-loaded detail routes, Vite manual vendor chunking (`react-vendor`, `motion`, `icons`), explicit image dimensions for zero CLS, and native lazy image loading.
-- **SEO & Accessibility**:
-  - Static Open Graph, Twitter Card, canonical URL, favicon set, `robots.txt`, `sitemap.xml`, `site.webmanifest`, and Schema.org `Person` JSON-LD in `index.html`.
-  - Dynamic per-route document `<title>` and `<meta name="description">`.
-  - Keyboard navigation, skip-to-content link, visible focus states, WCAG-compliant dark contrast, and full `prefers-reduced-motion` support.
-- **Static-Compatible Project Inquiry Form**:
-  - Works out of the box on static hosting by validating input and launching a pre-filled `mailto:` draft (plus one-click clipboard copy for email, phone, and formatted project briefs).
-  - Optionally supports direct AJAX submission to a static form provider (such as Formspree or Web3Forms) by setting `VITE_CONTACT_FORM_ENDPOINT`.
+- **Engineering Insights Publication (`/insights/`)**:
+  - 5 dedicated SEO-optimised category hubs (`/insights/business-systems/`, `/insights/business-automation/`, `/insights/inventory-sales-crm/`, `/insights/software-architecture/`, `/insights/tutorials/`).
+  - 15 complete, Markdown-managed articles (1,400–1,800 words each) with interactive Table of Contents, comparison tables, original SVG architecture/workflow diagrams, copyable code blocks, FAQs, contextual CTAs, and related article recommendations.
+  - 15 unique 1200×630 featured vector illustrations + 15 matching raster 1200×630 JPEG Open Graph cards (all < 85 KB).
+- **Client Acquisition & Consultation Hub (`/consultation/`)**:
+  - **Software Consultation Request Form** (configurable ZMW & USD budget ranges, industry, timeline, preferred contact method).
+  - **Interactive Project Requirements Brief Generator** (structured downloadable/submittable brief).
+  - **Software Scope & Complexity Estimator** (indicative architecture & rollout tier without fabricated fixed quotes).
+  - **Downloadable Business Software Planning Checklist** (`/resources/business-software-planning-checklist.html`).
+  - Contextual **WhatsApp** actions (`+260764209396`) across articles, services, consultation, and contact sections.
+- **Static Prerendering & Technical SEO**:
+  - Build-time prerender engine (`scripts/prerender.mjs`) generates real static `dist/<route>/index.html` files for all **31 clean URLs** (Homepage, Insights hub, 5 Categories, 15 Articles, 6 Services, Consultation, Author Profile, Privacy Policy) with unique `<title>`, `<meta name="description">`, `<link rel="canonical">`, Open Graph/Twitter cards, valid JSON-LD (`BlogPosting`, `BreadcrumbList`, `FAQPage`, `Service`, `ProfilePage`, `Person`, `Blog`), and full crawler-readable `<noscript>` HTML.
+  - Automated `sitemap.xml` generation (zero `#` fragments, includes image sitemap entries), `robots.txt`, `llms.txt`, `humans.txt`, `404.html`, and strict build-time validation (`scripts/validate-seo.mjs`) enforcing `< 1 MB` images, zero broken internal links, and zero duplicate metadata.
 
-## Project Structure
+## Commands
 
-```text
-├── .github/workflows/deploy.yml  # Automated GitHub Pages CI/CD
-├── public/                       # Static root assets (favicons, robots.txt, sitemap.xml)
-├── src/
-│   ├── assets/images/            # Portfolio photography & project screenshots
-│   ├── components/
-│   │   ├── common/               # BrandMark, LightboxModal, ScrollToTop
-│   │   ├── layout/               # Navbar, Footer, Layout
-│   │   ├── sections/             # Hero, About, Skills, Experience, Projects, Services, Contact
-│   │   └── ui/                   # Badge, Reveal, SectionHeader
-│   ├── data/portfolioData.ts     # Single source of truth for all site content
-│   ├── hooks/                    # useActiveSection, useDocumentMeta
-│   ├── pages/                    # HomePage, ProjectDetailPage, ServiceDetailPage, NotFoundPage
-│   ├── styles/index.css          # Tailwind v4 theme tokens & base styles
-│   ├── utils/scroll.ts           # Smooth section scrolling helper
-│   ├── App.tsx
-│   └── main.tsx
-├── index.html                    # Static HTML entry with full SEO & JSON-LD metadata
-├── package.json
-└── vite.config.ts
-```
-
-## Getting Started
-
-### Prerequisites
-
-- **Node.js** 20+ (tested on Node 22 / 24)
-- **npm** 10+
-
-### Installation
-
-```bash
+```powershell
+# Install dependencies
 npm install
-```
 
-### Local Development
-
-```bash
+# Local development server (http://localhost:5173/)
 npm run dev
-```
 
-### Type-Check & Production Build
+# Type-check only
+npm run lint
 
-```bash
+# Full production build + static prerendering + SEO & image validation
 npm run build
-```
 
-This runs TypeScript type-checking (`tsc -b`) followed by `vite build`, producing the static site inside `dist/`.
-
-### Preview Production Build Locally
-
-```bash
+# Preview production build locally
 npm run preview
 ```
 
-To verify repository subpath hosting locally (e.g. `/portfolio/`):
+## How to Publish a New Article
 
-```bash
-npm run preview:subpath
-```
+1. Add a 1200×630 featured graphic under `public/images/insights/<slug>.svg` (or `.webp`) and a 1200×630 JPEG/PNG social card under `public/images/insights/og/<slug>.jpg` (keep strictly below 1 MB; target 100–250 KB).
+2. Create a new Markdown file in `src/content/articles/`, e.g. `16-your-article-slug.md`, starting with a `---json ... ---` frontmatter block matching any existing file in `src/content/articles/`.
+3. Run `npm run build` — Vite bundles the article, `scripts/prerender.mjs` generates its static HTML page and updates `sitemap.xml`, and `scripts/validate-seo.mjs` verifies image sizes, metadata uniqueness, JSON-LD validity, and internal links.
+4. Commit and push to `master` to deploy automatically to GitHub Pages.
 
-## Deploying to GitHub Pages
+## Search Engine & Analytics Setup
 
-1. Push your changes to the `master` (or `main`) branch.
-2. In your GitHub repository, open **Settings → Pages**.
-3. Under **Build and deployment → Source**, select **GitHub Actions**.
-4. The workflow at `.github/workflows/deploy.yml` automatically installs dependencies, builds `dist/`, and deploys to GitHub Pages.
+1. **Google Search Console**:
+   - Verify domain property `johnmfula.com` via DNS TXT record (recommended).
+   - Open **Sitemaps** and submit `https://johnmfula.com/sitemap.xml`.
+   - Use **URL Inspection** to verify rich metadata on `/`, `/insights/`, and key commercial articles.
+2. **Bing Webmaster Tools**:
+   - Import directly from Google Search Console or verify via DNS, then submit `https://johnmfula.com/sitemap.xml`.
+3. **Google Analytics 4 (GA4)**:
+   - Measurement ID `G-2SP0D0V6BX` is already configured in `index.html`, with custom lead & engagement events wired in `src/utils/analytics.ts` (`article_view`, `service_page_view`, `consultation_cta_click`, `whatsapp_click`, `email_click`, `project_brief_submit`, `complexity_estimate`, `checklist_download`, `newsletter_subscribe`).
 
-### Hosting Modes Supported
+## Environment Variables (Optional Overrides)
 
-- **Repository Subpath** (`https://<username>.github.io/<repo>/`): Works out of the box with the default relative base path (`./`). You may also explicitly set a GitHub Actions Repository Variable `VITE_BASE_PATH` to `/<repo>/`.
-- **Custom Domain** (`https://johnmfula.com/`): Works out of the box with `./`, or set `VITE_BASE_PATH` to `/` and configure your custom domain in **Settings → Pages** (and add a `public/CNAME` file containing your domain if managed via Git).
-
-### Contact Form Email Gateway
-
-The contact form sends JSON POST requests directly from the static site to the configured email gateway (`https://email-gateway.rains.toolzm.com/api/send/otp/mail`), delivering client inquiries to `mfulajohn360@gmail.com` with payload fields `subject`, `from`, `to`, `senders_name`, and `body`.
-
-To override the gateway URL without editing code, set `VITE_CONTACT_FORM_ENDPOINT` in `.env.local` or as a GitHub Actions Repository Variable.
+- `VITE_BASE_PATH` — Defaults to `/` for `https://johnmfula.com/`. Set to `/portfolio/` if deploying to a repository subpath (`https://johnmfula.github.io/portfolio/`).
+- `VITE_CONTACT_FORM_ENDPOINT` — Defaults to `https://email-gateway.rains.toolzm.com/api/send/otp/mail`.
+- `VITE_EMAIL_GATEWAY_CORS` — Set to `true` once the remote email gateway returns `Access-Control-Allow-Origin` headers.
+- `VITE_NEWSLETTER_ENDPOINT` — Optional external newsletter provider webhook URL (defaults to sending verified subscription requests to `mfulajohn360@gmail.com` via the email gateway).

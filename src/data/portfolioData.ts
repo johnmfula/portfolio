@@ -91,7 +91,7 @@ export interface ServiceItem {
   shortTitle: string;
   tagline: string;
   summary: string;
-  icon: 'code' | 'smartphone' | 'webhook' | 'megaphone' | 'graduation';
+  icon: 'layers' | 'code' | 'smartphone' | 'webhook' | 'megaphone' | 'graduation';
   deliverables: {
     title: string;
     description: string;
@@ -434,6 +434,78 @@ export const ENTERPRISE_SYSTEMS: EnterpriseSystemItem[] = [
 
 export const SERVICES_LIST: ServiceItem[] = [
   {
+    slug: 'business-software-automation',
+    title: 'Custom Business Software & Automation',
+    shortTitle: 'Business Software & ERP',
+    tagline: 'Integrated ERP, inventory, CRM, HR, payroll, and workflow automation systems built around how your organisation actually operates.',
+    summary:
+      'Replace fragmented spreadsheets and manual bottlenecks with custom-engineered business management systems. I design and build integrated ERP modules, inventory and sales control platforms, HR and payroll automation, custom CRM pipelines, approval workflows, and real-time executive reporting tailored for Zambian and international organisations.',
+    icon: 'layers',
+    deliverables: [
+      {
+        title: 'Custom ERP & Operations Modules',
+        description:
+          'Unified platforms connecting finance, procurement, inventory, sales, and department workflows around a single relational source of truth.',
+      },
+      {
+        title: 'Inventory, Sales & CRM Systems',
+        description:
+          'Real-time stock movements, reorder alerts, supplier purchase orders, invoicing, customer interaction history, and structured sales pipelines.',
+      },
+      {
+        title: 'HR, Leave & Payroll Automation',
+        description:
+          'Centralised employee records, role-based leave and expense approvals, configurable payroll preparation workflows, payslips, and audit trails.',
+      },
+      {
+        title: 'Workflow Automation & Executive Analytics',
+        description:
+          'Multi-stage digital approvals, automated notifications, role-based permissions, and live management dashboards for operational clarity.',
+      },
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'Operational Discovery & Audit',
+        description:
+          'Map existing spreadsheets, manual bottlenecks, approval rules, integration needs, and user roles before proposing software scope.',
+      },
+      {
+        step: '02',
+        title: 'System & Database Architecture',
+        description:
+          'Design modular software boundaries, normalised relational schemas, security permissions, and phased rollout milestones.',
+      },
+      {
+        step: '03',
+        title: 'Iterative Build & Validation',
+        description:
+          'Deliver working modules in structured milestones with hands-on stakeholder testing, data migration planning, and verification.',
+      },
+      {
+        step: '04',
+        title: 'Deployment, Training & Support',
+        description:
+          'Roll out cleanly with role-based onboarding, documentation, monitoring, and structured post-launch maintenance.',
+      },
+    ],
+    technologies: [
+      'Elixir Phoenix',
+      'PHP Laravel',
+      'Python Django',
+      'React',
+      'PostgreSQL',
+      'SQL Server',
+      'REST APIs',
+      'Docker',
+    ],
+    idealFor: [
+      'SMEs, retail, and wholesale businesses outgrowing spreadsheets',
+      'Schools, financial institutions, and corporate teams automating internal approvals',
+      'Organisations needing custom ERP, inventory, CRM, or HR/payroll systems with full data ownership',
+    ],
+  },
+  {
     slug: 'web-development',
     title: 'Web Development',
     shortTitle: 'Web Development',
@@ -768,11 +840,10 @@ export const SERVICES_LIST: ServiceItem[] = [
 ];
 
 export const NAV_LINKS = [
-  { id: 'hero', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'services', label: 'Services' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'hero', label: 'Home', to: '/' },
+  { id: 'about', label: 'About', to: null },
+  { id: 'services', label: 'Services', to: null },
+  { id: 'projects', label: 'Projects', to: null },
+  { id: 'insights', label: 'Engineering Insights', to: '/insights/' },
+  { id: 'contact', label: 'Contact', to: null },
 ] as const;

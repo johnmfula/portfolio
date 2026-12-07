@@ -1,20 +1,28 @@
+import { useEffect } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
+  BookOpen,
   CheckCircle2,
   Code2,
+  FileCheck2,
   GraduationCap,
+  Layers,
   Megaphone,
+  MessageCircle,
   Smartphone,
   Webhook,
 } from 'lucide-react';
-import { SERVICES_LIST } from '@/data/portfolioData';
+import { SERVICES_LIST, SITE_META } from '@/data/portfolioData';
+import { ALL_ARTICLES } from '@/data/articlesRegistry';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
+import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
 import { Reveal } from '@/components/ui/Reveal';
 import { Badge } from '@/components/ui/Badge';
 
 const serviceIconMap = {
+  layers: Layers,
   code: Code2,
   smartphone: Smartphone,
   webhook: Webhook,
@@ -33,7 +41,15 @@ export function ServiceDetailPage() {
       ? `${service.title} — Services | John Mfula`
       : 'Service Not Found | John Mfula',
     description: service?.summary,
+    canonicalPath: service ? `/services/${service.slug}/` : undefined,
+    noIndex: !service,
   });
+
+  useEffect(() => {
+    if (service) {
+      trackEvent('service_page_view', { service_slug: service.slug });
+    }
+  }, [service]);
 
   if (!service) {
     return (
@@ -54,6 +70,14 @@ export function ServiceDetailPage() {
   }
 
   const Icon = serviceIconMap[service.icon];
+  const whatsappUrl = buildWhatsAppUrl(
+    SITE_META.phoneHref,
+    `Hello John, I am interested in your ${service.title} service and would like to discuss my organisation's requirements.`
+  );
+
+  const relatedInsights = ALL_ARTICLES.filter(
+    (a) => a.ctaServiceSlug === service.slug
+  ).slice(0, 3);
 
   return (
     <article className="pt-28 pb-24 sm:pt-32">
@@ -86,6 +110,45 @@ export function ServiceDetailPage() {
               <p className="mt-4 text-base leading-relaxed text-ink-secondary">
                 {service.summary}
               </p>
+
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <Link
+                  to="/consultation/"
+                  onClick={() =>
+                    trackEvent('consultation_cta_click', {
+                      source: `service_${service.slug}`,
+                    })
+                  }
+                  className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-ink transition hover:bg-emerald-300"
+                >
+                  Request a Consultation
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackEvent('whatsapp_click', { source: `service_${service.slug}` })
+                  }
+                  className="inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 px-5 py-3 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/20"
+                >
+                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  WhatsApp John
+                </a>
+                <a
+                  href="/resources/business-software-planning-checklist.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackEvent('checklist_download', { source: `service_${service.slug}` })
+                  }
+                  className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-3 text-xs font-semibold text-ink-secondary transition hover:border-accent/40 hover:text-ink"
+                >
+                  <FileCheck2 className="h-4 w-4 text-accent" aria-hidden="true" />
+                  Planning Checklist
+                </a>
+              </div>
             </Reveal>
 
             {/* Deliverables */}
@@ -95,10 +158,7 @@ export function ServiceDetailPage() {
               </h2>
               <div className="mt-5 grid gap-4 sm:grid-cols-2">
                 {service.deliverables.map((item) => (
-                  <div
-                    key={item.title}
-                    className="glass-panel rounded-2xl p-5"
-                  >
+                  <div key={item.title} className="glass-panel rounded-2xl p-5">
                     <h3 className="font-display text-base font-bold text-ink">
                       {item.title}
                     </h3>
@@ -131,6 +191,39 @@ export function ServiceDetailPage() {
                 ))}
               </div>
             </Reveal>
+
+            {/* Related Engineering Insights Reading */}
+            {relatedInsights.length > 0 && (
+              <Reveal delay={0.12}>
+                <div className="glass-panel rounded-2xl p-6">
+                  <div className="flex items-center justify-between gap-2">
+                    <h2 className="inline-flex items-center gap-2 font-display text-xl font-bold text-ink">
+                      <BookOpen className="h-5 w-5 text-accent" aria-hidden="true" />
+                      Related Engineering Insights
+                    </h2>
+                    <Link
+                      to="/insights/"
+                      className="text-xs font-semibold text-accent hover:underline"
+                    >
+                      All Articles →
+                    </Link>
+                  </div>
+                  <ul className="mt-4 divide-y divide-white/10">
+                    {relatedInsights.map((art) => (
+                      <li key={art.slug} className="py-3 first:pt-1 last:pb-0">
+                        <Link
+                          to={art.url}
+                          className="block font-display text-sm font-bold text-ink transition hover:text-accent"
+                        >
+                          {art.title}
+                        </Link>
+                        <p className="mt-1 text-xs text-ink-muted">{art.excerpt}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            )}
           </div>
 
           {/* Sidebar */}
@@ -171,17 +264,27 @@ export function ServiceDetailPage() {
                     Ready to Start?
                   </h3>
                   <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
-                    Let&apos;s discuss scope, architecture, and how we can ship this
-                    cleanly.
+                    Book a consultation or use the interactive Project Brief Generator to
+                    outline your requirements.
                   </p>
-                  <button
-                    type="button"
-                    onClick={() => navigate('/', { state: { scrollTo: 'contact' } })}
-                    className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-sm font-semibold text-accent-ink transition hover:bg-emerald-300"
-                  >
-                    Discuss Your Project
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </button>
+                  <div className="mt-4 flex flex-col gap-2.5">
+                    <Link
+                      to="/consultation/"
+                      className="flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-sm font-semibold text-accent-ink transition hover:bg-emerald-300"
+                    >
+                      Open Consultation Hub
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex w-full items-center justify-center gap-2 rounded-xl border border-emerald-400/35 bg-emerald-500/10 px-4 py-2.5 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/20"
+                    >
+                      <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                      Chat on WhatsApp
+                    </a>
+                  </div>
                 </div>
               </div>
             </Reveal>
@@ -198,7 +301,7 @@ export function ServiceDetailPage() {
                     return (
                       <li key={item.slug}>
                         <Link
-                          to={`/services/${item.slug}`}
+                          to={`/services/${item.slug}/`}
                           className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-medium transition ${
                             active
                               ? 'border border-accent/30 bg-accent/10 text-accent'

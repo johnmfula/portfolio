@@ -4,7 +4,7 @@ import {
   Code2,
   MapPin,
   Smartphone,
-  Sparkles,
+  Terminal,
   Webhook,
 } from 'lucide-react';
 import { HERO_CONTENT, SITE_META } from '@/data/portfolioData';
@@ -172,8 +172,11 @@ export function HeroSection() {
                         Senior Software Developer · Probase
                       </p>
                     </div>
-                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-accent/15 text-accent">
-                      <Sparkles className="h-4 w-4" aria-hidden="true" />
+                    <span
+                      title="Full-Stack & Systems Engineering"
+                      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-accent/35 bg-gradient-to-br from-accent/20 via-accent/10 to-transparent text-accent shadow-[0_0_18px_rgba(34,231,161,0.18)]"
+                    >
+                      <Terminal className="h-4 w-4" aria-hidden="true" />
                     </span>
                   </div>
                 </div>

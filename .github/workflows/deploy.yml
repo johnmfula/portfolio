@@ -34,10 +34,11 @@ jobs:
 
       - name: Build production static bundle
         env:
-          # Defaults to './' which works on both https://<user>.github.io/<repo>/ and custom domains.
-          # Optionally set repository variable VITE_BASE_PATH (e.g., '/portfolio/' or '/') to override.
-          VITE_BASE_PATH: ${{ vars.VITE_BASE_PATH || './' }}
+          # Defaults to '/' for custom domain hosting (https://johnmfula.com/) with clean nested URLs.
+          # For subpath hosting (https://<user>.github.io/<repo>/), set repository variable VITE_BASE_PATH='/portfolio/'.
+          VITE_BASE_PATH: ${{ vars.VITE_BASE_PATH || '/' }}
           VITE_CONTACT_FORM_ENDPOINT: ${{ vars.VITE_CONTACT_FORM_ENDPOINT || '' }}
+          VITE_NEWSLETTER_ENDPOINT: ${{ vars.VITE_NEWSLETTER_ENDPOINT || '' }}
         run: npm run build
 
       - name: Setup GitHub Pages

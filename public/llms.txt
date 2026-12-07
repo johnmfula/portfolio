@@ -1,0 +1,51 @@
+# John Mfula — Engineering Insights & Software Consultancy
+
+> Official portfolio and technical publication ("Engineering Insights") of John Mfula, Software Engineer & Technology Consultant based in Lusaka, Zambia, specialising in Custom Business Software Development, ERP, Inventory & Sales Management, HR & Payroll Automation, CRM, Workflow Automation, Fintech Integrations, and Scalable Software Architecture.
+
+## Core Pages
+- [Home & Portfolio](https://johnmfula.com/)
+- [Engineering Insights Publication](https://johnmfula.com/insights/)
+- [Custom Business Software & Automation Service](https://johnmfula.com/services/business-software-automation/)
+- [Software Consultation, Project Brief Generator & Complexity Estimator](https://johnmfula.com/consultation/)
+- [Business Software Planning Checklist](https://johnmfula.com/resources/business-software-planning-checklist.html)
+- [Author Profile: John Mfula](https://johnmfula.com/author/john-mfula/)
+
+## Categories
+- [Business Systems & ERP](https://johnmfula.com/insights/business-systems/)
+- [Business Automation](https://johnmfula.com/insights/business-automation/)
+- [Inventory, Sales & CRM](https://johnmfula.com/insights/inventory-sales-crm/)
+- [Software Architecture](https://johnmfula.com/insights/software-architecture/)
+- [Technical Tutorials](https://johnmfula.com/insights/tutorials/)
+
+## Published Articles (15 Complete Guides)
+1. [What Is ERP Software and How Can It Transform Your Business?](https://johnmfula.com/insights/business-systems/what-is-erp-software/)
+2. [Custom ERP vs Ready-Made ERP: Which Is Right for Your Business?](https://johnmfula.com/insights/business-systems/custom-erp-vs-ready-made-erp/)
+3. [7 Signs Your Business Needs a Business Management System](https://johnmfula.com/insights/business-systems/signs-your-business-needs-management-system/)
+4. [10 Business Processes Every Growing Business Should Automate](https://johnmfula.com/insights/business-automation/business-processes-to-automate/)
+5. [How to Automate HR and Payroll Operations in Your Organisation](https://johnmfula.com/insights/business-automation/hr-payroll-automation/)
+6. [How Workflow Automation Improves Business Productivity](https://johnmfula.com/insights/business-automation/workflow-automation-business-productivity/)
+7. [Why Every Growing Business Needs Digital Inventory Management](https://johnmfula.com/insights/inventory-sales-crm/digital-inventory-management/)
+8. [How to Build an Effective Customer Relationship Management System](https://johnmfula.com/insights/inventory-sales-crm/customer-relationship-management-system/)
+9. [The Importance of Real-Time Business Reporting and Analytics](https://johnmfula.com/insights/inventory-sales-crm/real-time-business-reporting-analytics/)
+10. [Designing Scalable Business Management Systems](https://johnmfula.com/insights/software-architecture/designing-scalable-business-management-systems/)
+11. [Understanding Multi-Tenant SaaS Architecture](https://johnmfula.com/insights/software-architecture/multi-tenant-saas-architecture/)
+12. [Choosing the Right Database for Enterprise Applications](https://johnmfula.com/insights/software-architecture/choosing-database-for-enterprise-applications/)
+13. [Building REST APIs with Laravel: A Practical Developer Guide](https://johnmfula.com/insights/tutorials/building-rest-apis-with-laravel/)
+14. [Building Business Applications with Django: A Practical Guide](https://johnmfula.com/insights/tutorials/building-business-applications-with-django/)
+15. [Using Elixir and Phoenix for Scalable Backend Systems](https://johnmfula.com/insights/tutorials/elixir-phoenix-scalable-backend-systems/)
+
+## Services
+- [Custom Business Software & Automation](https://johnmfula.com/services/business-software-automation/)
+- [Web Development](https://johnmfula.com/services/web-development/)
+- [Mobile Development](https://johnmfula.com/services/mobile-development/)
+- [API Development & Integration](https://johnmfula.com/services/api-development-integration/)
+- [Digital & SEO Marketing](https://johnmfula.com/services/digital-seo-marketing/)
+- [Academic Project Assistance](https://johnmfula.com/services/academic-project-assistance/)
+
+## Direct Contact & Verified Profiles
+- **Email:** mfulajohn360@gmail.com
+- **WhatsApp / Phone:** +260764209396
+- **Location:** Lusaka, Zambia
+- **LinkedIn:** https://www.linkedin.com/in/johnmfula360
+- **GitHub:** https://github.com/johnmfula
+- **Credly:** https://www.credly.com/users/john-mfula

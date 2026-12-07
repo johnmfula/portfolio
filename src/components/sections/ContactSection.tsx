@@ -1,5 +1,7 @@
 import { useState, type FormEvent } from 'react';
+import { Link } from 'react-router-dom';
 import {
+  ArrowRight,
   BadgeCheck,
   Check,
   Copy,
@@ -8,10 +10,12 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  MessageCircle,
   Phone,
   Send,
 } from 'lucide-react';
 import { SERVICES_LIST, SITE_META } from '@/data/portfolioData';
+import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Reveal } from '@/components/ui/Reveal';
 
@@ -230,6 +234,52 @@ export function ContactSection() {
                     )}
                   </button>
                 </div>
+
+                {/* WhatsApp Direct */}
+                <a
+                  href={buildWhatsAppUrl(
+                    SITE_META.phoneHref,
+                    'Hello John, I visited johnmfula.com and would like to discuss a software development or automation project.'
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent('whatsapp_click', { source: 'contact_section' })}
+                  className="flex items-center justify-between gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 transition hover:border-emerald-400 hover:bg-emerald-500/15"
+                >
+                  <span className="flex items-center gap-3.5">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-emerald-400/35 bg-emerald-500/20 text-emerald-300">
+                      <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    <span>
+                      <span className="block font-mono text-[11px] text-emerald-300 uppercase">
+                        WhatsApp Quick Chat
+                      </span>
+                      <span className="block text-sm font-semibold text-ink">
+                        Message {SITE_META.phoneDisplay}
+                      </span>
+                    </span>
+                  </span>
+                  <ArrowRight className="h-4 w-4 text-emerald-300" aria-hidden="true" />
+                </a>
+
+                {/* Consultation Hub Shortcut */}
+                <Link
+                  to="/consultation/"
+                  onClick={() =>
+                    trackEvent('consultation_cta_click', { source: 'contact_section' })
+                  }
+                  className="flex items-center justify-between gap-3 rounded-xl border border-accent/25 bg-accent/10 p-4 transition hover:border-accent hover:bg-accent/15"
+                >
+                  <span>
+                    <span className="block font-mono text-[11px] text-accent uppercase">
+                      Need Scoping &amp; Planning?
+                    </span>
+                    <span className="block text-sm font-semibold text-ink">
+                      Open Consultation Hub, Brief Generator &amp; Estimator
+                    </span>
+                  </span>
+                  <ArrowRight className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+                </Link>
 
                 {/* Location */}
                 <div className="flex items-center gap-3.5 rounded-xl border border-white/10 bg-white/[0.03] p-4">

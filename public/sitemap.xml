@@ -1,51 +1,272 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://johnmfula.com/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/og-image.jpg</image:loc>
+      <image:title>John Mfula — Full Stack Software Engineer</image:title>
+      <image:caption>John Mfula, Software Engineer and Technology Consultant in Lusaka, Zambia</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://johnmfula.com/#/projects/ecz-study-tool</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://johnmfula.com/insights/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/consultation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/author/john-mfula/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://johnmfula.com/#/projects/ucz-bemba-hymn-book</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://johnmfula.com/insights/business-systems/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/business-automation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/inventory-sales-crm/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/software-architecture/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/tutorials/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/services/business-software-automation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/services/web-development/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://johnmfula.com/#/services/web-development</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://johnmfula.com/services/mobile-development/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://johnmfula.com/#/services/mobile-development</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://johnmfula.com/services/api-development-integration/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://johnmfula.com/#/services/api-development-integration</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://johnmfula.com/services/digital-seo-marketing/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://johnmfula.com/#/services/digital-seo-marketing</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://johnmfula.com/services/academic-project-assistance/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://johnmfula.com/#/services/academic-project-assistance</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://johnmfula.com/insights/business-systems/what-is-erp-software/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/erp-software-integrated-business-dashboard.jpg</image:loc>
+      <image:title>What Is ERP Software and How Can It Transform Your Business?</image:title>
+      <image:caption>Integrated ERP software dashboard connecting finance, inventory, sales, procurement, and HR modules in one central business database</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/business-systems/custom-erp-vs-ready-made-erp/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/custom-erp-vs-ready-made-erp-comparison.jpg</image:loc>
+      <image:title>Custom ERP vs Ready-Made ERP: Which Is Right for Your Business?</image:title>
+      <image:caption>Side-by-side comparison visual of custom ERP software versus ready-made off-the-shelf ERP platforms across workflow fit, cost, and integrations</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/business-systems/signs-your-business-needs-management-system/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/signs-business-needs-management-system.jpg</image:loc>
+      <image:title>7 Signs Your Business Needs a Business Management System</image:title>
+      <image:caption>Diagnostic illustration showing seven operational warning signs that indicate a growing business needs an integrated business management system</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/business-automation/business-processes-to-automate/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/business-processes-to-automate-workflow.jpg</image:loc>
+      <image:title>10 Business Processes Every Growing Business Should Automate</image:title>
+      <image:caption>Diagram showing ten interconnected business processes automated across sales, finance, inventory, and human resources</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/business-automation/hr-payroll-automation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/hr-payroll-automation-dashboard.jpg</image:loc>
+      <image:title>How to Automate HR and Payroll Operations in Your Organisation</image:title>
+      <image:caption>Dashboard diagram illustrating integrated HR records, leave approvals, attendance tracking, payroll calculation, and payslip generation</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/business-automation/workflow-automation-business-productivity/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/workflow-automation-approval-stages.jpg</image:loc>
+      <image:title>How Workflow Automation Improves Business Productivity</image:title>
+      <image:caption>Workflow diagram showing structured request submission, role-based review, approval, escalation, and audit history stages</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/inventory-sales-crm/digital-inventory-management/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/digital-inventory-management-dashboard.jpg</image:loc>
+      <image:title>Why Every Growing Business Needs Digital Inventory Management</image:title>
+      <image:caption>Digital inventory management dashboard illustrating real-time stock balances, reorder alerts, branch transfers, and purchase order status</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/inventory-sales-crm/customer-relationship-management-system/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/customer-relationship-management-pipeline.jpg</image:loc>
+      <image:title>How to Build an Effective Customer Relationship Management System</image:title>
+      <image:caption>Customer relationship management pipeline illustrating lead capture, qualification, proposal stages, follow-up reminders, and account history</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/inventory-sales-crm/real-time-business-reporting-analytics/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/real-time-business-reporting-analytics.jpg</image:loc>
+      <image:title>The Importance of Real-Time Business Reporting and Analytics</image:title>
+      <image:caption>Conceptual real-time business reporting and analytics dashboard layout displaying sales, inventory, cash flow, and operational KPIs</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/software-architecture/designing-scalable-business-management-systems/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/scalable-business-system-architecture.jpg</image:loc>
+      <image:title>Designing Scalable Business Management Systems</image:title>
+      <image:caption>Layered architecture diagram of a scalable business management system showing presentation, API gateway, modular domain services, caching, database, and observability layers</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/software-architecture/multi-tenant-saas-architecture/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/multi-tenant-saas-architecture.jpg</image:loc>
+      <image:title>Understanding Multi-Tenant SaaS Architecture</image:title>
+      <image:caption>Architectural comparison diagram showing shared database, separate schema, and separate database multi-tenant SaaS isolation patterns</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/software-architecture/choosing-database-for-enterprise-applications/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/choosing-database-enterprise-applications.jpg</image:loc>
+      <image:title>Choosing the Right Database for Enterprise Applications</image:title>
+      <image:caption>Technical comparison visual illustrating enterprise database selection criteria across PostgreSQL, MySQL, and Microsoft SQL Server</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/tutorials/building-rest-apis-with-laravel/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/building-rest-apis-with-laravel.jpg</image:loc>
+      <image:title>Building REST APIs with Laravel: A Practical Developer Guide</image:title>
+      <image:caption>Architecture flow of a Laravel 11 REST API with Sanctum authentication, Form Request validation, Eloquent ORM, and API Resources</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/tutorials/building-business-applications-with-django/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/building-business-applications-with-django.jpg</image:loc>
+      <image:title>Building Business Applications with Django: A Practical Guide</image:title>
+      <image:caption>Layered architecture of a Django 5 business application showing PostgreSQL models, transactional service layer, server-rendered views, permissions, and DRF API</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/insights/tutorials/elixir-phoenix-scalable-backend-systems/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://johnmfula.com/images/insights/og/elixir-phoenix-scalable-backend-systems.jpg</image:loc>
+      <image:title>Using Elixir and Phoenix for Scalable Backend Systems</image:title>
+      <image:caption>Elixir and Phoenix backend architecture diagram illustrating OTP supervision trees, BEAM processes, Plug pipelines, Ecto contexts, and Phoenix Channels</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://johnmfula.com/privacy-policy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

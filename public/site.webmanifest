@@ -1,21 +1,33 @@
 {
+  "id": "./",
   "name": "John Mfula — Full Stack Software Engineer",
   "short_name": "John Mfula",
   "description": "Full Stack Software Engineer, Fintech Systems Specialist, and Software Consultant based in Lusaka, Zambia.",
+  "lang": "en",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#090d16",
   "theme_color": "#090d16",
+  "categories": ["business", "technology", "portfolio"],
   "icons": [
     {
-      "src": "./favicon.png",
-      "sizes": "192x192",
-      "type": "image/png"
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     },
     {
       "src": "./apple-touch-icon.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./favicon.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

@@ -6,8 +6,10 @@
   "description": "John Mfula — Full Stack Software Engineer & Fintech Architect Portfolio",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/prerender.mjs && node scripts/validate-seo.mjs",
+    "build:spa-only": "tsc -b && vite build",
     "lint": "tsc --noEmit",
+    "validate:seo": "node scripts/validate-seo.mjs",
     "preview": "vite preview",
     "preview:subpath": "vite preview --base=/portfolio/"
   },

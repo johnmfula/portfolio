@@ -1,0 +1,14 @@
+/* TEAM */
+Developer & Designer: John Mfula
+Role: Full Stack Software Engineer & Fintech Systems Consultant
+Location: Lusaka, Zambia
+Site: https://johnmfula.com/
+LinkedIn: https://www.linkedin.com/in/johnmfula360
+GitHub: https://github.com/johnmfula
+Credly: https://www.credly.com/users/john-mfula
+
+/* SITE */
+Last update: 2026-12-07
+Standards: HTML5, CSS3, TypeScript, Schema.org JSON-LD, WCAG 2.1
+Stack: React, Vite, Tailwind CSS, Framer Motion, Lucide React
+Hosting: GitHub Pages

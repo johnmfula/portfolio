@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Why Growing Businesses Need Digital Inventory Control">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1528"/>
+      <stop offset="55%" stop-color="#0f1f3a"/>
+      <stop offset="100%" stop-color="#0c172b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+    </pattern>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="5" fill="#0284c7"/>
+
+  <!-- Left Editorial Metadata -->
+  <g>
+    <!-- Publication badge -->
+    <rect x="68" y="64" width="34" height="34" rx="9" fill="#0284c7"/>
+    <text x="85" y="87" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="14" font-weight="800">JM</text>
+    <text x="114" y="80" fill="#f8fafc" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="15" font-weight="700">Engineering Insights</text>
+    <text x="114" y="97" fill="#94a3b8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">johnmfula.com</text>
+
+    <!-- Category pill -->
+    <rect x="68" y="138" width="247" height="34" rx="17" fill="rgba(2,132,199,0.2)" stroke="#0284c7" stroke-opacity="0.5"/>
+    <circle cx="88" cy="155" r="4" fill="#0284c7"/>
+    <text x="102" y="160" fill="#e2e8f0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="0.6">INVENTORY, SALES &amp; CRM</text>
+
+    <!-- Headline & subtitle -->
+    <text x="68" y="238" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Why Growing Businesses</text>
+    <text x="68" y="292" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Need Digital Inventory</text>
+    <text x="68" y="346" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Control</text>
+    <text x="68" y="414" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="400">Real-time stock tracking, reorder</text>
+    <text x="68" y="442" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="400">thresholds, and purchase workflows.</text>
+
+    <!-- Author footer strip -->
+    <line x1="68" y1="534" x2="540" y2="534" stroke="rgba(148,163,184,0.2)" stroke-width="1"/>
+    <text x="68" y="566" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">By John Mfula</text>
+    <text x="184" y="566" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="15">•</text>
+    <text x="200" y="566" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14">Software Engineer &amp; Technology Consultant</text>
+  </g>
+
+  <!-- Right Conceptual Enterprise Illustration -->
+  <g transform="translate(615, 68)" filter="url(#cardShadow)">
+    
+      <rect width="520" height="494" rx="20" fill="#ffffff"/>
+      <rect width="520" height="54" rx="20" fill="#0f172a"/>
+      <rect y="34" width="520" height="20" fill="#0f172a"/>
+      <text x="28" y="33" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">Stock &amp; Warehouse Control Ledger</text>
+      <text x="490" y="33" text-anchor="end" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11">LIVE LEDGER</text>
+
+      <!-- Stock Movement Header -->
+      <rect x="28" y="74" width="222" height="86" rx="14" fill="#f0f9ff" stroke="#bae6fd"/>
+      <text x="44" y="100" fill="#0369a1" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">GOODS RECEIPTS (GRN)</text>
+      <text x="44" y="126" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">Supplier → Warehouse</text>
+      <text x="44" y="145" fill="#475569" font-family="Inter, sans-serif" font-size="11.5">PO verification &amp; batch cost</text>
+
+      <rect x="270" y="74" width="222" height="86" rx="14" fill="#ecfdf5" stroke="#a7f3d0"/>
+      <text x="286" y="100" fill="#047857" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SALES &amp; TRANSFERS</text>
+      <text x="286" y="126" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">Real-Time Deduction</text>
+      <text x="286" y="145" fill="#475569" font-family="Inter, sans-serif" font-size="11.5">POS, branch transfers &amp; returns</text>
+
+      <!-- Conceptual Stock Table -->
+      <rect x="28" y="180" width="464" height="208" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="44" y="206" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SKU / ITEM</text>
+      <text x="240" y="206" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ON HAND</text>
+      <text x="330" y="206" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">REORDER</text>
+      <text x="418" y="206" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">STATUS</text>
+      <line x1="28" y1="218" x2="492" y2="218" stroke="#e2e8f0"/>
+
+      
+      <g transform="translate(0, 226)">
+        <text x="44" y="20" fill="#0f172a" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">SKU-104 • Inverter Unit</text>
+        <text x="255" y="20" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">42</text>
+        <text x="346" y="20" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="12">15</text>
+        <rect x="404" y="4" width="76" height="22" rx="11" fill="#d1fae5"/>
+        <text x="442" y="19" text-anchor="middle" fill="#059669" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Healthy</text>
+      </g>
+      <g transform="translate(0, 265)">
+        <text x="44" y="20" fill="#0f172a" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">SKU-209 • Solar Panel</text>
+        <text x="255" y="20" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">11</text>
+        <text x="346" y="20" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="12">20</text>
+        <rect x="404" y="4" width="76" height="22" rx="11" fill="#fef3c7"/>
+        <text x="442" y="19" text-anchor="middle" fill="#d97706" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Low Alert</text>
+      </g>
+      <g transform="translate(0, 304)">
+        <text x="44" y="20" fill="#0f172a" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">SKU-312 • Cable Roll 50m</text>
+        <text x="255" y="20" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">68</text>
+        <text x="346" y="20" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="12">25</text>
+        <rect x="404" y="4" width="76" height="22" rx="11" fill="#d1fae5"/>
+        <text x="442" y="19" text-anchor="middle" fill="#059669" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Healthy</text>
+      </g>
+      <g transform="translate(0, 343)">
+        <text x="44" y="20" fill="#0f172a" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">SKU-418 • Breaker Box</text>
+        <text x="255" y="20" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">4</text>
+        <text x="346" y="20" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="12">12</text>
+        <rect x="404" y="4" width="76" height="22" rx="11" fill="#fee2e2"/>
+        <text x="442" y="19" text-anchor="middle" fill="#dc2626" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Reorder PO</text>
+      </g>
+
+      <rect x="28" y="408" width="464" height="58" rx="14" fill="#0f172a"/>
+      <text x="48" y="434" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">INTEGRATED VALUATION &amp; ACCOUNTING</text>
+      <text x="48" y="454" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="12">Illustrative model — links purchases, stock movements &amp; COGS automatically</text>
+    
+  </g>
+</svg>

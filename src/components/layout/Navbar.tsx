@@ -4,9 +4,10 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { NAV_LINKS } from '@/data/portfolioData';
 import { useActiveSection } from '@/hooks/useActiveSection';
 import { scrollToSection } from '@/utils/scroll';
+import { trackEvent } from '@/utils/analytics';
 import { BrandMark } from '@/components/common/BrandMark';
 
-const SECTION_IDS = NAV_LINKS.map((item) => item.id);
+const SECTION_IDS = ['hero', 'about', 'services', 'projects', 'contact'] as const;
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -15,6 +16,8 @@ export function Navbar() {
   const navigate = useNavigate();
 
   const isHome = location.pathname === '/';
+  const isInsightsRoute =
+    location.pathname.startsWith('/insights') || location.pathname.startsWith('/author');
   const activeSection = useActiveSection(SECTION_IDS, isHome);
 
   useEffect(() => {
@@ -37,20 +40,24 @@ export function Navbar() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [mobileOpen]);
 
-  const handleSectionNav = (sectionId: string) => {
+  const handleNavClick = (id: string, to: string | null) => {
     setMobileOpen(false);
+    if (to && to !== '/') {
+      navigate(to);
+      return;
+    }
     if (isHome) {
-      scrollToSection(sectionId);
+      scrollToSection(id);
     } else {
-      navigate('/', { state: { scrollTo: sectionId } });
+      navigate('/', { state: { scrollTo: id } });
     }
   };
 
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled || mobileOpen
-          ? 'border-b border-white/10 bg-canvas/85 backdrop-blur-xl shadow-lg shadow-black/25'
+        scrolled || mobileOpen || !isHome
+          ? 'border-b border-white/10 bg-[#090d16]/92 backdrop-blur-xl shadow-lg shadow-black/25'
           : 'border-b border-transparent bg-transparent'
       }`}
     >
@@ -69,12 +76,33 @@ export function Navbar() {
         {/* Desktop Navigation */}
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">
           {NAV_LINKS.map((link) => {
-            const isActive = isHome && activeSection === link.id;
-            return (
+            const isActive =
+              (link.id === 'insights' && isInsightsRoute) ||
+              (isHome && activeSection === link.id);
+            return link.to && link.to !== '/' ? (
+              <Link
+                key={link.id}
+                to={link.to}
+                className={`relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+                  isActive
+                    ? 'text-accent'
+                    : 'text-ink-secondary hover:bg-white/[0.04] hover:text-ink'
+                }`}
+                aria-current={isActive ? 'page' : undefined}
+              >
+                {link.label}
+                {isActive && (
+                  <span
+                    className="absolute inset-x-3.5 -bottom-[1px] h-[2px] rounded-full bg-accent"
+                    aria-hidden="true"
+                  />
+                )}
+              </Link>
+            ) : (
               <button
                 key={link.id}
                 type="button"
-                onClick={() => handleSectionNav(link.id)}
+                onClick={() => handleNavClick(link.id, link.to)}
                 className={`relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
                   isActive
                     ? 'text-accent'
@@ -96,14 +124,16 @@ export function Navbar() {
 
         {/* Desktop CTA */}
         <div className="hidden items-center gap-3 lg:flex">
-          <button
-            type="button"
-            onClick={() => handleSectionNav('contact')}
+          <Link
+            to="/consultation/"
+            onClick={() =>
+              trackEvent('consultation_cta_click', { source: 'navbar_desktop' })
+            }
             className="inline-flex items-center gap-1.5 rounded-full bg-accent px-4 py-2 text-sm font-semibold text-accent-ink shadow-md shadow-accent/20 transition hover:bg-emerald-300 active:scale-[0.98]"
           >
-            Work with John
+            Request Consultation
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </button>
+          </Link>
         </div>
 
         {/* Mobile Menu Toggle */}
@@ -132,12 +162,14 @@ export function Navbar() {
         >
           <ul className="space-y-1">
             {NAV_LINKS.map((link) => {
-              const isActive = isHome && activeSection === link.id;
+              const isActive =
+                (link.id === 'insights' && isInsightsRoute) ||
+                (isHome && activeSection === link.id);
               return (
                 <li key={link.id}>
                   <button
                     type="button"
-                    onClick={() => handleSectionNav(link.id)}
+                    onClick={() => handleNavClick(link.id, link.to)}
                     className={`flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-base font-medium transition ${
                       isActive
                         ? 'bg-accent/10 text-accent'
@@ -154,14 +186,17 @@ export function Navbar() {
             })}
           </ul>
           <div className="mt-4 border-t border-white/10 pt-4">
-            <button
-              type="button"
-              onClick={() => handleSectionNav('contact')}
+            <Link
+              to="/consultation/"
+              onClick={() => {
+                setMobileOpen(false);
+                trackEvent('consultation_cta_click', { source: 'navbar_mobile' });
+              }}
               className="flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-accent-ink transition hover:bg-emerald-300"
             >
-              Start a Project
+              Request Consultation
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </button>
+            </Link>
           </div>
         </nav>
       )}

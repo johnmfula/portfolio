@@ -1,35 +1,39 @@
-import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { BadgeCheck, Facebook, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
-import { NAV_LINKS, SERVICES_LIST, SITE_META } from '@/data/portfolioData';
-import { scrollToSection } from '@/utils/scroll';
+import { Link } from 'react-router-dom';
+import {
+  BadgeCheck,
+  Facebook,
+  Github,
+  Linkedin,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+} from 'lucide-react';
+import { SERVICES_LIST, SITE_META } from '@/data/portfolioData';
+import { AUTHOR_PROFILE, INSIGHT_CATEGORIES } from '@/data/insightsMeta';
+import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
 import { BrandMark } from '@/components/common/BrandMark';
 
 export function Footer() {
-  const location = useLocation();
-  const navigate = useNavigate();
   const currentYear = new Date().getFullYear();
-
-  const handleSectionLink = (sectionId: string) => {
-    if (location.pathname === '/') {
-      scrollToSection(sectionId);
-    } else {
-      navigate('/', { state: { scrollTo: sectionId } });
-    }
-  };
+  const whatsappUrl = buildWhatsAppUrl(
+    SITE_META.phoneHref,
+    'Hello John, I visited johnmfula.com and would like to discuss a software project.'
+  );
 
   return (
-    <footer className="border-t border-white/10 bg-canvas-elevated/80">
+    <footer className="border-t border-white/10 bg-[#0b1220] text-ink">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column */}
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-4">
             <Link to="/" className="inline-block rounded-lg">
               <BrandMark showRole />
             </Link>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-muted">
               {SITE_META.footerTagline}
             </p>
-            <div className="mt-6 flex items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-2.5">
               <a
                 href={SITE_META.social.linkedin}
                 target="_blank"
@@ -67,49 +71,80 @@ export function Footer() {
               >
                 <BadgeCheck className="h-4 w-4" aria-hidden="true" />
               </a>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent('whatsapp_click', { source: 'footer' })}
+                aria-label="Message John Mfula on WhatsApp"
+                title="WhatsApp"
+                className="flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-500/25 bg-emerald-500/10 text-emerald-300 transition hover:border-emerald-400 hover:bg-emerald-500/20"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              </a>
             </div>
           </div>
 
-          {/* Navigation Column */}
-          <div className="lg:col-span-2">
+          {/* Engineering Insights Column */}
+          <div className="lg:col-span-3">
             <h3 className="font-mono text-xs font-semibold tracking-wider text-ink uppercase">
-              Navigation
+              Engineering Insights
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
-              {NAV_LINKS.map((link) => (
-                <li key={link.id}>
-                  <button
-                    type="button"
-                    onClick={() => handleSectionLink(link.id)}
+              <li>
+                <Link to="/insights/" className="text-ink-muted transition hover:text-accent">
+                  All Articles &amp; Guides
+                </Link>
+              </li>
+              {INSIGHT_CATEGORIES.map((cat) => (
+                <li key={cat.slug}>
+                  <Link
+                    to={`/insights/${cat.slug}/`}
                     className="text-ink-muted transition hover:text-accent"
                   >
-                    {link.label}
-                  </button>
+                    {cat.name}
+                  </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to={AUTHOR_PROFILE.url}
+                  className="text-ink-muted transition hover:text-accent"
+                >
+                  Author: {AUTHOR_PROFILE.name}
+                </Link>
+              </li>
             </ul>
           </div>
 
-          {/* Services Column */}
+          {/* Services & Tools Column */}
           <div className="lg:col-span-2">
             <h3 className="font-mono text-xs font-semibold tracking-wider text-ink uppercase">
-              Services
+              Services &amp; Tools
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {SERVICES_LIST.map((service) => (
                 <li key={service.slug}>
                   <Link
-                    to={`/services/${service.slug}`}
+                    to={`/services/${service.slug}/`}
                     className="text-ink-muted transition hover:text-accent"
                   >
                     {service.shortTitle}
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/consultation/"
+                  className="font-medium text-accent transition hover:text-emerald-300"
+                >
+                  Consultation &amp; Briefs
+                </Link>
+              </li>
             </ul>
           </div>
 
-          {/* Contact Column */}
+          {/* Direct Contact Column */}
           <div className="lg:col-span-3">
             <h3 className="font-mono text-xs font-semibold tracking-wider text-ink uppercase">
               Direct Contact
@@ -118,6 +153,7 @@ export function Footer() {
               <li>
                 <a
                   href={`mailto:${SITE_META.email}`}
+                  onClick={() => trackEvent('email_click', { source: 'footer' })}
                   className="inline-flex items-center gap-2.5 transition hover:text-accent"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
@@ -138,6 +174,20 @@ export function Footer() {
                 <span>{SITE_META.location}</span>
               </li>
             </ul>
+            <div className="mt-5 flex flex-wrap gap-3 text-xs text-ink-muted">
+              <Link to="/privacy-policy/" className="hover:text-accent">
+                Privacy Policy
+              </Link>
+              <span aria-hidden="true">·</span>
+              <a
+                href="/resources/business-software-planning-checklist.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-accent"
+              >
+                Planning Checklist
+              </a>
+            </div>
           </div>
         </div>
 
@@ -146,7 +196,7 @@ export function Footer() {
             © {currentYear} <strong className="font-medium text-ink">{SITE_META.name}</strong>. All
             rights reserved.
           </p>
-          <p>Built with React, TypeScript &amp; Tailwind CSS · Designed &amp; Engineered by John Mfula</p>
+          <p>Engineering Insights &amp; Portfolio · Engineered by John Mfula</p>
         </div>
       </div>
     </footer>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Software Planning Checklist — John Mfula | Engineering Insights</title>
+    <meta
+      name="description"
+      content="A practical printable guide for organisations planning custom ERP, inventory, CRM, HR/payroll, or business process automation software."
+    />
+    <style>
+      :root {
+        --navy: #0b1528;
+        --blue: #1d4ed8;
+        --slate: #334155;
+        --muted: #64748b;
+        --border: #cbd5e1;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 32px 20px;
+        background: #f8fafc;
+        color: #0f172a;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.6;
+      }
+      .sheet {
+        max-width: 820px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        overflow: hidden;
+      }
+      header {
+        background: var(--navy);
+        color: #ffffff;
+        padding: 32px 36px;
+      }
+      .eyebrow {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #38bdf8;
+      }
+      h1 {
+        margin: 10px 0 6px;
+        font-size: 26px;
+        line-height: 1.2;
+      }
+      .subtitle {
+        margin: 0;
+        color: #cbd5e1;
+        font-size: 14px;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+      }
+      .btn {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 9999px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        border: none;
+      }
+      .btn-primary { background: #2563eb; color: #ffffff; }
+      .btn-secondary { background: rgba(255,255,255,0.12); color: #ffffff; }
+      main { padding: 32px 36px; }
+      section { margin-bottom: 26px; }
+      h2 {
+        font-size: 17px;
+        color: var(--navy);
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 6px;
+        margin: 0 0 12px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      li {
+        padding: 6px 0 6px 28px;
+        position: relative;
+        font-size: 14px;
+        color: var(--slate);
+      }
+      li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 10px;
+        width: 15px;
+        height: 15px;
+        border: 2px solid var(--blue);
+        border-radius: 4px;
+      }
+      .cta {
+        margin-top: 32px;
+        padding: 24px;
+        border-radius: 12px;
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+      }
+      .cta h3 { margin: 0 0 8px; font-size: 17px; color: var(--navy); }
+      .cta p { margin: 0 0 10px; font-size: 14px; color: var(--slate); }
+      footer {
+        padding: 16px 36px;
+        border-top: 1px solid #e2e8f0;
+        font-size: 12px;
+        color: var(--muted);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      @media print {
+        body { background: #ffffff; padding: 0; }
+        .sheet { border: none; border-radius: 0; }
+        .actions { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sheet">
+      <header>
+        <div class="eyebrow">Engineering Insights · Free Planning Guide</div>
+        <h1>Business Software Planning Checklist</h1>
+        <p class="subtitle">A Practical Guide for Organisations Preparing for ERP, Automation, Inventory, CRM, or Custom Software</p>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+          <a class="btn btn-secondary" href="https://johnmfula.com/consultation/">Request a Consultation</a>
+        </div>
+      </header>
+
+      <main>
+        <section>
+          <h2>1. Operational Challenges &amp; Bottlenecks</h2>
+          <ul>
+            <li>Identify the top 3 recurring tasks where staff spend excessive manual effort or re-enter the same data.</li>
+            <li>Document where errors, stock discrepancies, delayed approvals, or missed customer follow-ups occur most often.</li>
+            <li>Clarify what business decisions are currently delayed because accurate figures are not available on demand.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>2. Existing Software, Spreadsheets &amp; Data Sources</h2>
+          <ul>
+            <li>List every Excel workbook, paper form, WhatsApp approval group, and standalone tool used across departments.</li>
+            <li>Identify which records need to be migrated cleanly (customers, products/SKUs, suppliers, opening stock, employee lists).</li>
+            <li>Note any data cleanup required before migration (duplicate customer records, inconsistent SKU codes).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. Required Business Modules (Must-Have vs Phase 2)</h2>
+          <ul>
+            <li>Separate essential Phase 1 modules (e.g., Inventory, Invoicing, Approvals) from Phase 2 enhancements.</li>
+            <li>Define core modules needed: ERP Core, Inventory &amp; Warehousing, Sales &amp; CRM, HR &amp; Payroll, Procurement, Analytics.</li>
+            <li>Document organisation-specific rules (multi-branch stock transfers, discount limits, credit limits, approval thresholds).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Users, Roles &amp; Permissions</h2>
+          <ul>
+            <li>Estimate total user count today and projected growth over the next 2–3 years.</li>
+            <li>Map job roles (e.g., Cashier, Warehouse Officer, Department Manager, Accountant, Executive) and what each may view or approve.</li>
+            <li>Identify whether mobile access is required for field sales, warehouse staff, or executives approving requests remotely.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>5. Integration Needs</h2>
+          <ul>
+            <li>List external platforms that must connect: accounting software, payment gateways, mobile money, banking APIs, or email/SMS alerts.</li>
+            <li>Confirm whether each external provider offers API documentation, sandbox credentials, or CSV export formats.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>6. Reporting &amp; Analytics Requirements</h2>
+          <ul>
+            <li>List the exact weekly and monthly reports management relies on (sales by branch, stock valuation, invoice ageing, expense summaries).</li>
+            <li>Specify export needs (PDF invoices/payslips, Excel/CSV accounting exports, scheduled email summaries).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>7. Security, Auditability &amp; Governance</h2>
+          <ul>
+            <li>Require individual user accounts, strong password policies, HTTPS encryption, and role-based access control (RBAC).</li>
+            <li>Define which actions require immutable audit trails (stock adjustments, voided invoices, payroll edits, approvals).</li>
+            <li>Confirm automated daily database backups, restore testing expectations, and data ownership terms.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>8. Implementation Priorities &amp; Readiness</h2>
+          <ul>
+            <li>Assign an internal project champion who can validate workflows and coordinate staff testing.</li>
+            <li>Plan realistic timelines for user acceptance testing (UAT), staff training, and parallel running during cutover.</li>
+            <li>Verify local statutory/compliance rules with qualified finance or legal advisors (especially for payroll and invoicing).</li>
+          </ul>
+        </section>
+
+        <div class="cta">
+          <h3>Ready to Turn This Checklist Into a Clear Technical Plan?</h3>
+          <p>
+            Share your completed notes with <strong>John Mfula</strong> (Software Engineer &amp; Technology Consultant) for a structured software discovery consultation.
+          </p>
+          <p>
+            <strong>Website:</strong> https://johnmfula.com/consultation/ &nbsp;|&nbsp;
+            <strong>Email:</strong> mfulajohn360@gmail.com &nbsp;|&nbsp;
+            <strong>WhatsApp:</strong> +260764209396
+          </p>
+        </div>
+      </main>
+
+      <footer>
+        <span>Published by Engineering Insights — By John Mfula</span>
+        <span>https://johnmfula.com/insights/</span>
+      </footer>
+    </div>
+  </body>
+</html>

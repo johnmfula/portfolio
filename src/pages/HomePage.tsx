@@ -6,6 +6,7 @@ import { SkillsSection } from '@/components/sections/SkillsSection';
 import { ExperienceSection } from '@/components/sections/ExperienceSection';
 import { ProjectsSection } from '@/components/sections/ProjectsSection';
 import { ServicesSection } from '@/components/sections/ServicesSection';
+import { LatestInsightsSection } from '@/components/sections/LatestInsightsSection';
 import { ContactSection } from '@/components/sections/ContactSection';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 import { scrollToSection } from '@/utils/scroll';
@@ -17,7 +18,8 @@ export function HomePage() {
   useDocumentMeta({
     title: 'John Mfula | Full Stack Software Engineer & Fintech Consultant',
     description:
-      'John Mfula is a results-driven Full Stack Software Engineer and software consultant based in Lusaka, Zambia, specializing in custom software, web and mobile applications, APIs, payment infrastructure, and fintech platforms.',
+      'John Mfula is a results-driven Full Stack Software Engineer and software consultant based in Lusaka, Zambia, specializing in custom business software, ERP systems, web and mobile applications, APIs, payment infrastructure, and fintech platforms.',
+    canonicalPath: '/',
   });
 
   useEffect(() => {
@@ -39,6 +41,7 @@ export function HomePage() {
       <ExperienceSection />
       <ProjectsSection />
       <ServicesSection />
+      <LatestInsightsSection />
       <ContactSection />
     </>
   );

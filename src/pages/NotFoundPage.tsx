@@ -5,6 +5,8 @@ import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 export function NotFoundPage() {
   useDocumentMeta({
     title: 'Page Not Found | John Mfula',
+    description: 'The requested page could not be found on John Mfula’s portfolio.',
+    noIndex: true,
   });
 
   return (

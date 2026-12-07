@@ -1,3 +1,6 @@
+# robots.txt for https://johnmfula.com/
+# Allows all search engines and AI discovery crawlers to index public content.
+
 User-agent: *
 Allow: /
 
