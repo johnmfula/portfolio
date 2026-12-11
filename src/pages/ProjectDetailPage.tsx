@@ -194,6 +194,7 @@ export function ProjectDetailPage() {
                 </div>
               </div>
 
+              {/* Temporarily disabled commercial project CTA:
               <div className="mt-6 border-t border-white/10 pt-6">
                 <p className="text-xs text-ink-muted">
                   Interested in building a similar platform?
@@ -207,6 +208,7 @@ export function ProjectDetailPage() {
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </button>
               </div>
+              */}
             </div>
           </Reveal>
         </div>

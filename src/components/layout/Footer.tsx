@@ -9,7 +9,8 @@ import {
   MessageCircle,
   Phone,
 } from 'lucide-react';
-import { SERVICES_LIST, SITE_META } from '@/data/portfolioData';
+// Uncomment SERVICES_LIST when restoring Services & Tools footer column:
+import { /* SERVICES_LIST, */ SITE_META } from '@/data/portfolioData';
 import { AUTHOR_PROFILE, INSIGHT_CATEGORIES } from '@/data/insightsMeta';
 import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
 import { BrandMark } from '@/components/common/BrandMark';
@@ -18,15 +19,17 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
   const whatsappUrl = buildWhatsAppUrl(
     SITE_META.phoneHref,
-    'Hello John, I visited johnmfula.com and would like to discuss a software project.'
+    // Original commercial WhatsApp message:
+    // 'Hello John, I visited johnmfula.com and would like to discuss a software project.'
+    'Hello John, I visited johnmfula.com and would like to connect.'
   );
 
   return (
     <footer className="border-t border-white/10 bg-[#0b1220] text-ink">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
-          {/* Brand Column */}
-          <div className="lg:col-span-4">
+          {/* Brand Column (original span when Services column is enabled: lg:col-span-4) */}
+          <div className="lg:col-span-5">
             <Link to="/" className="inline-block rounded-lg">
               <BrandMark showRole />
             </Link>
@@ -85,8 +88,8 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Engineering Insights Column */}
-          <div className="lg:col-span-3">
+          {/* Engineering Insights Column (original span when Services column is enabled: lg:col-span-3) */}
+          <div className="lg:col-span-4">
             <h3 className="font-mono text-xs font-semibold tracking-wider text-ink uppercase">
               Engineering Insights
             </h3>
@@ -117,7 +120,7 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Services & Tools Column */}
+          {/* Services & Tools Column — temporarily disabled commercial links
           <div className="lg:col-span-2">
             <h3 className="font-mono text-xs font-semibold tracking-wider text-ink uppercase">
               Services &amp; Tools
@@ -143,6 +146,7 @@ export function Footer() {
               </li>
             </ul>
           </div>
+          */}
 
           {/* Direct Contact Column */}
           <div className="lg:col-span-3">
@@ -178,6 +182,7 @@ export function Footer() {
               <Link to="/privacy-policy/" className="hover:text-accent">
                 Privacy Policy
               </Link>
+              {/* Temporarily disabled commercial planning checklist link:
               <span aria-hidden="true">·</span>
               <a
                 href="/resources/business-software-planning-checklist.html"
@@ -187,6 +192,7 @@ export function Footer() {
               >
                 Planning Checklist
               </a>
+              */}
             </div>
           </div>
         </div>

@@ -587,4 +587,6 @@ Moving a Laravel API from local development to production requires deliberate op
 
 For complete framework reference material, consult the official [Laravel 11 Documentation](https://laravel.com/docs/11.x).
 
+<!-- Temporarily disabled commercial service & consultation CTA:
 If your team needs help architecting a secure Laravel backend, connecting existing business platforms, or auditing an API before launch, explore our [API Development & System Integration](/services/api-development-integration/) and [Full-Stack Web Development](/services/web-development/) services, or [book an engineering consultation](/consultation/) to review your technical requirements.
+-->

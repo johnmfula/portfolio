@@ -70,7 +70,10 @@ This operational gap is exactly what **ERP software** is built to close. Instead
 
 Enterprise Resource Planning (ERP) software is a centralised business management system that coordinates an organisation's daily operations from a single backbone. When a sales officer confirms an order, the warehouse sees the stock commitment immediately, procurement knows when to replenish low items, and finance receives invoice data ready for revenue recognition and receivable tracking.
 
+<!-- Original line with commercial service link:
 In plain terms, ERP replaces a patchwork of disconnected tools with one coordinated workspace. Each department still uses screens and permissions tailored to its role, yet everyone works from the same live records. For leaders exploring [Custom Business Software & Automation](/services/business-software-automation/), ERP is best understood not as an IT novelty, but as an operational discipline enforced by software.
+-->
+In plain terms, ERP replaces a patchwork of disconnected tools with one coordinated workspace. Each department still uses screens and permissions tailored to its role, yet everyone works from the same live records. For leaders exploring custom business software and automation, ERP is best understood not as an IT novelty, but as an operational discipline enforced by software.
 
 ## How Traditional Businesses Manage Departments Separately
 
@@ -195,4 +198,6 @@ Evaluate candidate solutions with operational discipline:
 
 ERP software transforms a growing business by removing the hidden drag of fragmented tools and conflicting numbers. When every department operates on one unified platform, leaders gain clear visibility, staff stop fighting clerical rework, and the company builds dependable capacity for growth.
 
+<!-- Temporarily disabled commercial consultation CTA:
 If you are planning to unify your business operations, [Request a Consultation](/consultation/) to review your workflows and map out an ERP approach tailored to your organisation.
+-->

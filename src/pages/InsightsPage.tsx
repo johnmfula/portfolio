@@ -4,7 +4,8 @@ import {
   ArrowRight,
   BookOpen,
   Clock,
-  FileCheck2,
+  // Uncomment FileCheck2 when restoring Planning Checklist link:
+  // FileCheck2,
   Search,
   Sparkles,
   X,
@@ -135,6 +136,7 @@ export function InsightsPage() {
               )}
             </div>
 
+            {/* Temporarily disabled commercial consultation & checklist CTAs:
             <div className="flex flex-wrap items-center gap-3">
               <Link
                 to="/consultation/"
@@ -151,6 +153,7 @@ export function InsightsPage() {
                 Software Planning Checklist
               </Link>
             </div>
+            */}
           </div>
 
           {/* Category Filter Strip */}
@@ -263,12 +266,14 @@ export function InsightsPage() {
                     Read Full Guide
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
+                  {/* Temporarily disabled commercial service link:
                   <Link
                     to={`/services/${featuredArticle.ctaServiceSlug}/`}
                     className="text-sm font-semibold text-blue-700 hover:underline"
                   >
                     Explore ERP &amp; Business Software →
                   </Link>
+                  */}
                 </div>
               </div>
             </article>
@@ -469,7 +474,7 @@ export function InsightsPage() {
           </section>
         )}
 
-        {/* Consultation & Interactive Tools Conversion Banner */}
+        {/* Consultation & Interactive Tools Conversion Banner — temporarily disabled
         <section className="rounded-3xl border border-blue-200 bg-gradient-to-r from-blue-50 via-white to-sky-50 p-7 sm:p-10">
           <div className="grid items-center gap-6 lg:grid-cols-12">
             <div className="lg:col-span-8">
@@ -501,6 +506,7 @@ export function InsightsPage() {
             </div>
           </div>
         </section>
+        */}
 
         <NewsletterSection />
       </div>

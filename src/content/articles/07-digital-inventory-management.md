@@ -177,4 +177,7 @@ Inventory creates its highest return when integrated inside a unified business s
 - **Sales to COGS:** Issuing an invoice deducts stock, recognises revenue, and posts Cost of Goods Sold to the General Ledger.
 - **Adjustments to Expense Accounts:** Approved write-offs post transparently to wastage or shrinkage accounts.
 
+<!-- Original line with commercial service & consultation links:
 For businesses with multi-branch approvals, custom pricing tiers, or local tax workflows, [custom business software and automation](/services/business-software-automation/) aligns the platform to real operations. Start by cleaning your product catalogue, standardising SKUs, running a baseline stock count, and enforcing consistent receiving and transfer rules—or [book a consultation](/consultation/) to map out a tailored rollout plan.
+-->
+For businesses with multi-branch approvals, custom pricing tiers, or local tax workflows, custom business software and automation aligns the platform to real operations. Start by cleaning your product catalogue, standardising SKUs, running a baseline stock count, and enforcing consistent receiving and transfer rules.

@@ -13,7 +13,8 @@ export function slugifyHeading(text: string): string {
 }
 
 export function extractTocHeadings(markdown: string): TocHeading[] {
-  const lines = markdown.split(/\r?\n/);
+  const cleaned = markdown.replace(/<!--[\s\S]*?-->/g, '');
+  const lines = cleaned.split(/\r?\n/);
   const headings: TocHeading[] = [];
   let inCodeBlock = false;
 
@@ -41,6 +42,7 @@ export function extractTocHeadings(markdown: string): TocHeading[] {
 
 export function countWords(markdown: string): number {
   const stripped = markdown
+    .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/```[\s\S]*?```/g, ' ')
     .replace(/:::diagram\s+[^\n]+:::/g, ' ')
     .replace(/[#>*_`|[\]()-]/g, ' ')

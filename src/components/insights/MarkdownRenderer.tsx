@@ -153,7 +153,8 @@ function parseTableRow(line: string): string[] {
 }
 
 export function MarkdownRenderer({ content, articleSlug }: MarkdownRendererProps) {
-  const lines = content.split(/\r?\n/);
+  const cleanedContent = content.replace(/<!--[\s\S]*?-->/g, '');
+  const lines = cleanedContent.split(/\r?\n/);
   const blocks: ReactNode[] = [];
   let i = 0;
   let blockKey = 0;

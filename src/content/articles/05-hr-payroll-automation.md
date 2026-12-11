@@ -168,4 +168,7 @@ The comparison below highlights the operational shift organisations experience w
 
 In practice, an integrated HR management system operates as a unified web platform backed by a relational database. Employee onboarding triggers record creation and role provisioning; daily attendance and leave portals feed clean operational inputs; the payroll engine processes locked periods using validated, configurable calculation tables; and finance receives clean cost-centre journals while leadership views real-time workforce analytics.
 
+<!-- Original line with commercial service & consultation links:
 Whether deployed as a dedicated modular platform or connected to existing accounting software through our [custom business software and automation services](/services/business-software-automation/), the right implementation adapts to your organisational structure without forcing unnecessary complexity. If your team is ready to move beyond fragile payroll spreadsheets and manual leave tracking, [book a consultation](/consultation/) to discuss a tailored roadmap for your organisation.
+-->
+Whether deployed as a dedicated modular platform or connected to existing accounting software through custom business software and automation, the right implementation adapts to your organisational structure without forcing unnecessary complexity.

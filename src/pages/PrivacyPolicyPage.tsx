@@ -6,8 +6,11 @@ import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 export function PrivacyPolicyPage() {
   useDocumentMeta({
     title: 'Privacy Policy | John Mfula — Engineering Insights',
+    // Original commercial description:
+    // description:
+    //   'How johnmfula.com and Engineering Insights handle contact enquiries, consultation requests, newsletter subscriptions, and basic website analytics.',
     description:
-      'How johnmfula.com and Engineering Insights handle contact enquiries, consultation requests, newsletter subscriptions, and basic website analytics.',
+      'How johnmfula.com and Engineering Insights handle contact enquiries, newsletter subscriptions, and basic website analytics.',
     canonicalPath: '/privacy-policy/',
   });
 
@@ -38,6 +41,7 @@ export function PrivacyPolicyPage() {
               <h2 className="font-display text-lg font-bold text-slate-900">
                 1. Information You Voluntarily Provide
               </h2>
+              {/* Original commercial wording:
               <p className="mt-2">
                 When you submit a contact enquiry, software consultation form, project
                 brief, or Engineering Insights newsletter subscription request, we only
@@ -45,17 +49,32 @@ export function PrivacyPolicyPage() {
                 name, email address, WhatsApp number, and project details). We use this
                 information solely to respond to your enquiry or deliver requested updates.
               </p>
+              */}
+              <p className="mt-2">
+                When you submit a contact message or Engineering Insights newsletter
+                subscription request, we only collect the information you explicitly enter
+                (such as your name, email address, and message). We use this information
+                solely to respond to your message or deliver requested updates.
+              </p>
             </section>
 
             <section>
               <h2 className="font-display text-lg font-bold text-slate-900">
                 2. Website Analytics
               </h2>
+              {/* Original commercial wording:
               <p className="mt-2">
                 This website uses Google Analytics 4 (GA4) to understand aggregate page
                 views, article readership, and navigation trends so we can improve our
                 content and services. We do not send personally identifiable contact form
                 fields (such as your name, email, or message text) to analytics events.
+              </p>
+              */}
+              <p className="mt-2">
+                This website uses Google Analytics 4 (GA4) to understand aggregate page
+                views, article readership, and navigation trends so we can improve our
+                content. We do not send personally identifiable contact form fields (such
+                as your name, email, or message text) to analytics events.
               </p>
             </section>
 

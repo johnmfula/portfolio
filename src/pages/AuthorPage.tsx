@@ -1,19 +1,21 @@
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight,
+  // Uncomment ArrowRight, MessageCircle, buildWhatsAppUrl, trackEvent when restoring consultation CTAs:
+  // ArrowRight,
   Award,
   BadgeCheck,
   Briefcase,
+  ExternalLink,
   Github,
   Linkedin,
   MapPin,
-  MessageCircle,
+  // MessageCircle,
 } from 'lucide-react';
 import { AUTHOR_PROFILE } from '@/data/insightsMeta';
 import { ALL_ARTICLES } from '@/data/articlesRegistry';
 import { CERTIFICATIONS_LIST, EDUCATION_LIST, EXPERIENCE_LIST, SITE_META } from '@/data/portfolioData';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
-import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
+// import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
 import { ArticleCard } from '@/components/insights/ArticleCard';
 
 export function AuthorPage() {
@@ -23,10 +25,11 @@ export function AuthorPage() {
     canonicalPath: AUTHOR_PROFILE.url,
   });
 
-  const whatsappUrl = buildWhatsAppUrl(
-    SITE_META.phoneHref,
-    'Hello John, I found your profile on Engineering Insights and would like to discuss a software project.'
-  );
+  // Temporarily disabled commercial WhatsApp CTA:
+  // const whatsappUrl = buildWhatsAppUrl(
+  //   SITE_META.phoneHref,
+  //   'Hello John, I found your profile on Engineering Insights and would like to discuss a software project.'
+  // );
 
   return (
     <div className="bg-slate-50 text-slate-900">
@@ -60,6 +63,7 @@ export function AuthorPage() {
               </p>
 
               <div className="mt-6 flex flex-wrap items-center gap-3">
+                {/* Temporarily disabled commercial consultation & project WhatsApp CTAs:
                 <Link
                   to="/consultation/"
                   className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-500"
@@ -77,6 +81,7 @@ export function AuthorPage() {
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   WhatsApp
                 </a>
+                */}
                 <a
                   href={SITE_META.social.linkedin}
                   target="_blank"
@@ -153,11 +158,31 @@ export function AuthorPage() {
                 <li key={cert.name} className="flex items-start gap-2.5">
                   <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" aria-hidden="true" />
                   <span>
-                    <strong>{cert.name}</strong> — {cert.provider} ({cert.year})
+                    <a
+                      href={cert.credentialUrl ?? SITE_META.social.credly}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-slate-900 transition hover:text-blue-700 hover:underline"
+                    >
+                      {cert.name}
+                    </a>{' '}
+                    — {cert.provider} ({cert.year})
                   </span>
                 </li>
               ))}
             </ul>
+            <div className="border-t border-slate-100 pt-3">
+              <a
+                href={SITE_META.social.credly}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 transition hover:text-emerald-800 hover:underline"
+              >
+                <BadgeCheck className="h-4 w-4" aria-hidden="true" />
+                View Verified Credly Badges
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </section>
 

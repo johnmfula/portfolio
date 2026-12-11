@@ -90,7 +90,10 @@ Silent data corruption occurs when half of a business operation succeeds and the
 - **Isolation:** Concurrent users do not observe incomplete intermediate writes. Modern engines use **Multi-Version Concurrency Control (MVCC)** so readers do not block writers under standard isolation levels (`READ COMMITTED` or `REPEATABLE READ`), while supporting `SERIALIZABLE` isolation when strict serialisability is required.
 - **Durability:** Once `COMMIT` succeeds, changes are persisted to durable transaction logs that survive crashes or power loss.
 
+<!-- Original line with commercial service link:
 Understanding isolation levels, deadlocks, and lock contention is vital when automating critical workflows across [business software and operational systems](/services/business-software-automation/).
+-->
+Understanding isolation levels, deadlocks, and lock contention is vital when automating critical workflows across business software and operational systems.
 
 ## Comparing Leading Enterprise Relational Databases
 
@@ -154,7 +157,10 @@ Protect the data tier with layered controls regardless of engine:
 - **Least privilege:** Separate schema-migration accounts from runtime application roles. Runtime credentials should execute `SELECT`, `INSERT`, `UPDATE`, and `DELETE` only—never `DROP TABLE` or superuser operations.
 - **Network isolation:** Host databases in private subnets with no public internet exposure, restricting access to application security groups and audited bastion hosts.
 
+<!-- Original line with commercial service link:
 Organisations integrating databases across internal platforms and external partners can explore our [API development and system integration services](/services/api-development-integration/) for secure boundary design.
+-->
+Organisations integrating databases across internal platforms and external partners should prioritize disciplined API development and system integration boundary design.
 
 ## Practical Decision Framework
 
@@ -166,4 +172,6 @@ Evaluate five pragmatic factors before committing to a database engine:
 4. **Compliance and HA targets:** Confirm alignment with RPO/RTO requirements, audit logging, and regional data residency.
 5. **Growth trajectory:** Verify connection pooling, partitioning, and tenant isolation behaviour as data grows from gigabytes to terabytes.
 
+<!-- Temporarily disabled commercial consultation CTA:
 If you are choosing a database engine, diagnosing production performance issues, or architecting a resilient enterprise data layer, [request an architecture consultation](/consultation/) to align your persistence strategy with long-term operational goals.
+-->

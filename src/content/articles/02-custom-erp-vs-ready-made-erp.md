@@ -72,7 +72,10 @@ If your team is still aligning on ERP fundamentals, start with [What Is ERP Soft
 
 **Ready-made (off-the-shelf) ERP** is commercial software built for a broad market. Organisations pay recurring subscriptions or licence fees, configure company settings—such as charts of accounts, warehouses, tax rules, and user roles—and operate within the vendor's established workflow design. Its main appeal is rapid deployment using proven templates.
 
+<!-- Original line with commercial service link:
 **Custom ERP** is designed specifically around one organisation's commercial rules, approvals, reporting structure, and external integrations. Rather than paying for dozens of unused screens or forcing staff into awkward workarounds, the software mirrors how your business creates value. Modern [Custom Business Software & Automation](/services/business-software-automation/) projects do not reinvent foundational plumbing from scratch; experienced engineers use mature frameworks and modular patterns—explored in [Designing Scalable Business Management Systems](/insights/software-architecture/designing-scalable-business-management-systems/)—to build maintainable systems tailored precisely to operational needs.
+-->
+**Custom ERP** is designed specifically around one organisation's commercial rules, approvals, reporting structure, and external integrations. Rather than paying for dozens of unused screens or forcing staff into awkward workarounds, the software mirrors how your business creates value. Modern custom business software and automation projects do not reinvent foundational plumbing from scratch; experienced engineers use mature frameworks and modular patterns—explored in [Designing Scalable Business Management Systems](/insights/software-architecture/designing-scalable-business-management-systems/)—to build maintainable systems tailored precisely to operational needs.
 
 ## Custom ERP vs Ready-Made ERP: Practical Comparison
 
@@ -168,4 +171,6 @@ Before committing budget, align operations, finance, and technical leaders aroun
 
 The choice between custom ERP and ready-made ERP is a strategic business decision, not merely a software comparison. Ready-made platforms reward organisations that fit standard templates and prize fast setup; custom ERP rewards organisations whose unique workflows, local integrations, and multi-branch growth outgrow commercial constraints.
 
+<!-- Temporarily disabled commercial consultation CTA:
 If you would like an objective review of which approach aligns best with your workflows and budget, [Request a Consultation](/consultation/) before committing to a platform.
+-->

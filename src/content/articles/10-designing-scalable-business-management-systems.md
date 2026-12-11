@@ -78,7 +78,10 @@ Begin with a discovery phase separating **functional workflows** from **non-func
 - **Volume and concurrency forecasts:** Model month-end reporting surges, bulk imports, concurrent branch users, and multi-year retention targets rather than quiet daily averages.
 - **Integrations and compliance:** Map banking, mobile money, tax, and accounting APIs alongside approval hierarchies and statutory audit retention rules upfront.
 
+<!-- Original line with commercial service link:
 For teams investing in [custom business software and workflow automation](/services/business-software-automation/), clear domain boundaries prevent the classic "god table" anti-pattern where one overloaded table is mutated by five unrelated workflows.
+-->
+For teams investing in custom business software and workflow automation, clear domain boundaries prevent the classic "god table" anti-pattern where one overloaded table is mutated by five unrelated workflows.
 
 ## Modular System Architecture: Monolith vs Microservices
 
@@ -105,7 +108,10 @@ Build your API layer around four durable conventions:
 3. **Predictable pagination and validation:** Enforce cursor-based pagination on large ledgers and validate payloads strictly before executing domain logic.
 4. **Published contracts:** Maintain OpenAPI specifications directly from code so internal teams and integration partners build against verified contracts.
 
+<!-- Original line with commercial service link:
 Teams connecting multiple internal platforms and third-party services can explore our [API development and system integration services](/services/api-development-integration/) for contract governance patterns.
+-->
+Teams connecting multiple internal platforms and third-party services should apply structured API development and system integration contract governance patterns.
 
 ## Architectural Layers, Failure Modes, and Security Controls
 
@@ -165,4 +171,6 @@ Define recovery commitments with business stakeholders before launch:
 
 A system remains scalable over years only when engineers can observe behaviour and ship changes safely. Instrument services with **structured JSON logs** linked by correlation IDs, **operational metrics** (p95/p99 latency, error rates, queue depth, connection pool saturation, slow queries), and **distributed tracing**. Pair observability with integration tests covering critical financial invariants, forward-only database migrations, and concise Architecture Decision Records (ADRs) documenting trade-offs.
 
+<!-- Temporarily disabled commercial consultation CTA:
 If your organisation is planning a new enterprise platform or modernising a legacy business system, [book a technical consultation](/consultation/) to review your architecture, data design, and implementation roadmap.
+-->

@@ -152,4 +152,6 @@ For technical teams evaluating how to structure state machines, relational audit
 
 Workflow automation succeeds best when organisations start with clear operational policies and build software around how decisions genuinely need to flow. Rather than buying bloated platforms packed with unused features, focus on clean forms, well-defined approval matrices, reliable notifications, and transparent audit trails that fit your team's daily rhythm.
 
+<!-- Temporarily disabled commercial service & consultation CTA:
 If stalled approvals, scattered documents, or manual status chasing are holding your operations back, explore our [custom business software and automation services](/services/business-software-automation/) or [request a consultation](/consultation/) to map out a practical workflow architecture for your organisation.
+-->

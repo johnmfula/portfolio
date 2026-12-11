@@ -1,13 +1,16 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { ArrowUpRight, Menu, X } from 'lucide-react';
+// Uncomment ArrowUpRight and trackEvent when restoring Request Consultation CTA:
+import { /* ArrowUpRight, */ Menu, X } from 'lucide-react';
 import { NAV_LINKS } from '@/data/portfolioData';
 import { useActiveSection } from '@/hooks/useActiveSection';
 import { scrollToSection } from '@/utils/scroll';
-import { trackEvent } from '@/utils/analytics';
+// import { trackEvent } from '@/utils/analytics';
 import { BrandMark } from '@/components/common/BrandMark';
 
-const SECTION_IDS = ['hero', 'about', 'services', 'projects', 'contact'] as const;
+// Original SECTION_IDS with services:
+// const SECTION_IDS = ['hero', 'about', 'services', 'projects', 'contact'] as const;
+const SECTION_IDS = ['hero', 'about', 'projects', 'contact'] as const;
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -122,7 +125,7 @@ export function Navbar() {
           })}
         </nav>
 
-        {/* Desktop CTA */}
+        {/* Desktop CTA — temporarily disabled commercial consultation link
         <div className="hidden items-center gap-3 lg:flex">
           <Link
             to="/consultation/"
@@ -135,6 +138,7 @@ export function Navbar() {
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
+        */}
 
         {/* Mobile Menu Toggle */}
         <button
@@ -185,6 +189,7 @@ export function Navbar() {
               );
             })}
           </ul>
+          {/* Temporarily disabled commercial consultation CTA
           <div className="mt-4 border-t border-white/10 pt-4">
             <Link
               to="/consultation/"
@@ -198,6 +203,7 @@ export function Navbar() {
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
+          */}
         </nav>
       )}
     </header>

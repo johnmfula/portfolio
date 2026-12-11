@@ -126,7 +126,8 @@ function inlineMdToHtml(text) {
 }
 
 function markdownToStaticHtml(md) {
-  const lines = md.split(/\r?\n/);
+  const cleanedMd = md.replace(/<!--[\s\S]*?-->/g, '');
+  const lines = cleanedMd.split(/\r?\n/);
   const out = [];
   let i = 0;
 
@@ -467,8 +468,9 @@ for (const cat of CATEGORIES) {
     staticBodyHtml: `<nav><a href="/">Home</a> / <a href="/insights/">Engineering Insights</a> / ${escapeHtml(cat.name)}</nav>
 <h1>${escapeHtml(cat.name)}</h1>
 <p>${escapeHtml(cat.intro)}</p>
-<ul>${catArticles.map((a) => `<li><a href="${a.url}">${escapeHtml(a.title)}</a> — ${escapeHtml(a.excerpt)}</li>`).join('')}</ul>
-<p><a href="/consultation/">Request a Software Consultation</a></p>`,
+<ul>${catArticles.map((a) => `<li><a href="${a.url}">${escapeHtml(a.title)}</a> — ${escapeHtml(a.excerpt)}</li>`).join('')}</ul>`,
+    // Temporarily disabled commercial consultation link in category staticBodyHtml:
+    // <p><a href="/consultation/">Request a Software Consultation</a></p>
   });
   writeRouteHtml(routePath, html);
   prerenderedCount++;
@@ -566,15 +568,17 @@ for (const article of articles) {
 <img src="${escapeHtml(article.featuredImage)}" alt="${escapeHtml(article.imageAlt)}" width="1200" height="630" />
 ${markdownToStaticHtml(article.body)}
 ${faqHtml}
-<p><a href="/consultation/">${escapeHtml(article.ctaHeadline)}</a></p>
 </article>`,
+    // Temporarily disabled commercial consultation CTA link in article staticBodyHtml:
+    // <p><a href="/consultation/">${escapeHtml(article.ctaHeadline)}</a></p>
   });
 
   writeRouteHtml(article.url, html);
   prerenderedCount++;
 }
 
-// 5. Prerender all 6 Service pages
+// 5. Prerender all 6 Service pages — temporarily disabled commercial routes
+/*
 for (const svc of SERVICES) {
   const routePath = `/services/${svc.slug}/`;
   const html = buildHtmlPage(baseHtml, {
@@ -608,9 +612,11 @@ for (const svc of SERVICES) {
   writeRouteHtml(routePath, html);
   prerenderedCount++;
 }
+*/
 
-// 6. Prerender /consultation/, /author/john-mfula/, /privacy-policy/
+// 6. Prerender /author/john-mfula/, /privacy-policy/ (/consultation/ temporarily disabled)
 {
+  /* Temporarily disabled commercial consultation route:
   const consultHtml = buildHtmlPage(baseHtml, {
     routePath: '/consultation/',
     title: 'Request a Software Consultation & Project Planner | John Mfula',
@@ -642,12 +648,14 @@ for (const svc of SERVICES) {
   });
   writeRouteHtml('/consultation/', consultHtml);
   prerenderedCount++;
+  */
 
   const authorHtml = buildHtmlPage(baseHtml, {
     routePath: '/author/john-mfula/',
     title: 'John Mfula — Author & Software Engineer | Engineering Insights',
+    // Original: 'John Mfula is a Software Engineer and Technology Consultant specialising in custom software development, fintech integrations, enterprise applications and business process automation.',
     description:
-      'John Mfula is a Software Engineer and Technology Consultant specialising in custom software development, fintech integrations, enterprise applications and business process automation.',
+      'John Mfula is a Full Stack Software Engineer specialising in custom software development, fintech integrations, enterprise applications and business process automation.',
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -667,7 +675,8 @@ for (const svc of SERVICES) {
         },
       ],
     },
-    staticBodyHtml: `<h1>John Mfula — Software Engineer &amp; Technology Consultant</h1>
+    // Original h1: <h1>John Mfula — Software Engineer &amp; Technology Consultant</h1>
+    staticBodyHtml: `<h1>John Mfula — Full Stack Software Engineer</h1>
 <p>John Mfula specialises in custom software development, fintech integrations, enterprise applications, and business process automation.</p>
 <h2>Published Articles</h2>
 <ul>${articles.map((a) => `<li><a href="${a.url}">${escapeHtml(a.title)}</a></li>`).join('')}</ul>`,
@@ -678,15 +687,17 @@ for (const svc of SERVICES) {
   const privacyHtml = buildHtmlPage(baseHtml, {
     routePath: '/privacy-policy/',
     title: 'Privacy Policy | John Mfula — Engineering Insights',
+    // Original: 'How johnmfula.com and Engineering Insights handle contact enquiries, consultation requests, newsletter subscriptions, and basic website analytics.',
     description:
-      'How johnmfula.com and Engineering Insights handle contact enquiries, consultation requests, newsletter subscriptions, and basic website analytics.',
+      'How johnmfula.com and Engineering Insights handle contact enquiries, newsletter subscriptions, and basic website analytics.',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       url: `${SITE_URL}/privacy-policy/`,
       name: 'Privacy Policy — John Mfula',
     },
-    staticBodyHtml: `<h1>Privacy Policy</h1><p>Information submitted via consultation, contact, or newsletter forms on johnmfula.com is used solely to respond to your enquiry or deliver Engineering Insights updates. Contact mfulajohn360@gmail.com to opt out or request removal.</p>`,
+    // Original staticBodyHtml mentioned consultation forms
+    staticBodyHtml: `<h1>Privacy Policy</h1><p>Information submitted via contact or newsletter forms on johnmfula.com is used solely to respond to your message or deliver Engineering Insights updates. Contact mfulajohn360@gmail.com to opt out or request removal.</p>`,
   });
   writeRouteHtml('/privacy-policy/', privacyHtml);
   prerenderedCount++;
@@ -702,11 +713,13 @@ const sitemapEntries = [
     image: {
       loc: `${SITE_URL}/og-image.jpg`,
       title: 'John Mfula — Full Stack Software Engineer',
-      caption: 'John Mfula, Software Engineer and Technology Consultant in Lusaka, Zambia',
+      // Original caption: 'John Mfula, Software Engineer and Technology Consultant in Lusaka, Zambia',
+      caption: 'John Mfula, Full Stack Software Engineer in Lusaka, Zambia',
     },
   },
   { loc: `${SITE_URL}/insights/`, lastmod: TODAY, changefreq: 'weekly', priority: '0.95' },
-  { loc: `${SITE_URL}/consultation/`, lastmod: TODAY, changefreq: 'monthly', priority: '0.9' },
+  // Temporarily disabled commercial consultation & service sitemap URLs:
+  // { loc: `${SITE_URL}/consultation/`, lastmod: TODAY, changefreq: 'monthly', priority: '0.9' },
   { loc: `${SITE_URL}/author/john-mfula/`, lastmod: TODAY, changefreq: 'monthly', priority: '0.8' },
   ...CATEGORIES.map((c) => ({
     loc: `${SITE_URL}/insights/${c.slug}/`,
@@ -714,12 +727,12 @@ const sitemapEntries = [
     changefreq: 'weekly',
     priority: '0.85',
   })),
-  ...SERVICES.map((s) => ({
-    loc: `${SITE_URL}/services/${s.slug}/`,
-    lastmod: TODAY,
-    changefreq: 'monthly',
-    priority: s.slug === 'business-software-automation' ? '0.95' : '0.8',
-  })),
+  // ...SERVICES.map((s) => ({
+  //   loc: `${SITE_URL}/services/${s.slug}/`,
+  //   lastmod: TODAY,
+  //   changefreq: 'monthly',
+  //   priority: s.slug === 'business-software-automation' ? '0.95' : '0.8',
+  // })),
   ...articles.map((a) => ({
     loc: `${SITE_URL}${a.url}`,
     lastmod: a.updatedAt,

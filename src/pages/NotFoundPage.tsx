@@ -18,8 +18,9 @@ export function NotFoundPage() {
         This page doesn&apos;t exist.
       </h1>
       <p className="mt-4 text-base text-ink-secondary">
+        {/* Original: The link may be outdated or the route was moved. Head back to the main portfolio to explore John Mfula&apos;s work and services. */}
         The link may be outdated or the route was moved. Head back to the main portfolio
-        to explore John Mfula&apos;s work and services.
+        to explore John Mfula&apos;s engineering work and technical articles.
       </p>
       <Link
         to="/"

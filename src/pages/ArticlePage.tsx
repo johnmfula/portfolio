@@ -26,9 +26,10 @@ import {
 import { SITE_META } from '@/data/portfolioData';
 import { extractTocHeadings } from '@/utils/markdown';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
-import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
+// Uncomment buildWhatsAppUrl and ArticleCtaBanner when restoring article consultation CTAs:
+import { /* buildWhatsAppUrl, */ trackEvent } from '@/utils/analytics';
 import { MarkdownRenderer } from '@/components/insights/MarkdownRenderer';
-import { ArticleCtaBanner } from '@/components/insights/ArticleCtaBanner';
+// import { ArticleCtaBanner } from '@/components/insights/ArticleCtaBanner';
 import { AuthorBioCard } from '@/components/insights/AuthorBioCard';
 import { ArticleCard } from '@/components/insights/ArticleCard';
 import { NewsletterSection } from '@/components/insights/NewsletterSection';
@@ -243,7 +244,7 @@ export function ArticlePage() {
                 </nav>
               )}
 
-              {/* Sidebar Consultation Card */}
+              {/* Sidebar Consultation Card — temporarily disabled commercial CTA
               <div className="rounded-2xl border border-blue-200 bg-blue-50/70 p-5">
                 <p className="font-mono text-[11px] font-bold tracking-wider text-blue-800 uppercase">
                   Need Expert Help?
@@ -277,6 +278,7 @@ export function ArticlePage() {
                   </a>
                 </div>
               </div>
+              */}
             </div>
           </aside>
 
@@ -323,7 +325,7 @@ export function ArticlePage() {
             {/* Article Prose */}
             <MarkdownRenderer content={article.body} articleSlug={article.slug} />
 
-            {/* Contextual Conversion CTA */}
+            {/* Contextual Conversion CTA — temporarily disabled commercial CTA
             <ArticleCtaBanner
               headline={article.ctaHeadline}
               description={article.ctaDescription}
@@ -332,6 +334,7 @@ export function ArticlePage() {
               whatsappMessage={article.whatsappMessage}
               sourceLabel={`article_${article.slug}`}
             />
+            */}
 
             {/* FAQs Accordion */}
             {article.faqs.length > 0 && (

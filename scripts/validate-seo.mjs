@@ -40,7 +40,7 @@ for (const file of articleFiles) {
     continue;
   }
   const meta = JSON.parse(match[1]);
-  const body = match[2].trim();
+  const body = match[2].trim().replace(/<!--[\s\S]*?-->/g, '');
   const words = body
     .replace(/```[\s\S]*?```/g, ' ')
     .replace(/:::diagram\s+[^\n]+:::/g, ' ')
@@ -88,13 +88,14 @@ const expectedRoutes = [
   '/insights/inventory-sales-crm/',
   '/insights/software-architecture/',
   '/insights/tutorials/',
-  '/services/business-software-automation/',
-  '/services/web-development/',
-  '/services/mobile-development/',
-  '/services/api-development-integration/',
-  '/services/digital-seo-marketing/',
-  '/services/academic-project-assistance/',
-  '/consultation/',
+  // Temporarily disabled commercial service & consultation routes:
+  // '/services/business-software-automation/',
+  // '/services/web-development/',
+  // '/services/mobile-development/',
+  // '/services/api-development-integration/',
+  // '/services/digital-seo-marketing/',
+  // '/services/academic-project-assistance/',
+  // '/consultation/',
   '/author/john-mfula/',
   '/privacy-policy/',
   ...articles.map((a) => a.url),

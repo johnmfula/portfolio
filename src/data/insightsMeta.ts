@@ -72,9 +72,13 @@ export const AUTHOR_PROFILE = {
   name: 'John Mfula',
   slug: 'john-mfula',
   url: '/author/john-mfula/',
-  designation: 'Software Engineer | Technology Consultant',
+  // Original commercial designation & bio:
+  // designation: 'Software Engineer | Technology Consultant',
+  // location: 'Lusaka, Zambia',
+  // bio: 'John Mfula is a Software Engineer and Technology Consultant specialising in custom software development, fintech integrations, enterprise applications and business process automation. He works with modern technologies to design and develop scalable digital solutions that help organisations improve their operations and solve practical business challenges.',
+  designation: 'Full Stack Software Engineer',
   location: 'Lusaka, Zambia',
-  bio: 'John Mfula is a Software Engineer and Technology Consultant specialising in custom software development, fintech integrations, enterprise applications and business process automation. He works with modern technologies to design and develop scalable digital solutions that help organisations improve their operations and solve practical business challenges.',
+  bio: 'John Mfula is a Full Stack Software Engineer specialising in custom software development, fintech integrations, enterprise applications and business process automation. He works with modern technologies to design and develop scalable digital solutions that help organisations improve their operations and solve practical business challenges.',
   extendedBio: [
     'With more than six years of hands-on engineering experience spanning core banking integrations, payment infrastructure, automated POS settlement, and custom full-stack web and mobile platforms, John bridges the gap between executive business requirements and dependable software architecture.',
     'Through Engineering Insights, he publishes practical guides for business leaders evaluating ERP, inventory, CRM, HR, and workflow automation systems alongside in-depth architecture patterns and code tutorials for backend engineers working with Laravel, Django, Elixir Phoenix, and relational databases.',

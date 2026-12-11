@@ -189,10 +189,15 @@ Organisations evaluating CRM software generally weigh off-the-shelf SaaS platfor
 | **Long-Term Cost Structure** | Recurring per-user monthly fees that climb steeply as headcount grows or advanced tiers are unlocked. | Higher initial engineering investment, followed by predictable hosting and maintenance with no per-seat penalty. |
 | **Data Ownership & Security** | Data resides on vendor-controlled multi-tenant infrastructure under vendor pricing and policy terms. | Complete ownership of database schema, hosting location, access controls, and compliance rules. |
 
+<!-- Original line with commercial service link:
 If your sales team is small and your process matches a standard SaaS pipeline cleanly, a ready-made tool can provide a quick starting point. However, if your CRM must tie directly into custom quotations, branch inventory availability, multi-level credit approvals, or local messaging workflows—or if per-seat foreign-currency subscriptions become unsustainable—a tailored system built under [custom business software and automation](/services/business-software-automation/) delivers far stronger long-term alignment.
+-->
+If your sales team is small and your process matches a standard SaaS pipeline cleanly, a ready-made tool can provide a quick starting point. However, if your CRM must tie directly into custom quotations, branch inventory availability, multi-level credit approvals, or local messaging workflows—or if per-seat foreign-currency subscriptions become unsustainable—a tailored system built with custom business software and automation delivers far stronger long-term alignment.
 
 ## Building Adoption Into Your Rollout
 
 Even a well-engineered CRM delivers little return if staff view it as clerical overhead. Start lean: define five clear pipeline stages, import clean active customer records, train staff around real daily scenarios, and make sure reminders and quotation templates visibly save effort. When leadership runs weekly pipeline reviews directly inside the CRM rather than asking for separate spreadsheets, disciplined usage follows naturally.
 
+<!-- Temporarily disabled commercial consultation CTA:
 To centralise your customer database, streamline follow-ups, or build a custom CRM integrated with your existing operations, [schedule a consultation](/consultation/) to map out a practical rollout for your team.
+-->

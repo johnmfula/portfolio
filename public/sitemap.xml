@@ -11,7 +11,7 @@
     <image:image>
       <image:loc>https://johnmfula.com/og-image.jpg</image:loc>
       <image:title>John Mfula — Full Stack Software Engineer</image:title>
-      <image:caption>John Mfula, Software Engineer and Technology Consultant in Lusaka, Zambia</image:caption>
+      <image:caption>John Mfula, Full Stack Software Engineer in Lusaka, Zambia</image:caption>
     </image:image>
   </url>
   <url>
@@ -19,12 +19,6 @@
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://johnmfula.com/consultation/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://johnmfula.com/author/john-mfula/</loc>
@@ -61,42 +55,6 @@
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://johnmfula.com/services/business-software-automation/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://johnmfula.com/services/web-development/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://johnmfula.com/services/mobile-development/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://johnmfula.com/services/api-development-integration/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://johnmfula.com/services/digital-seo-marketing/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://johnmfula.com/services/academic-project-assistance/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://johnmfula.com/insights/business-systems/what-is-erp-software/</loc>

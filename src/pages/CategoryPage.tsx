@@ -1,13 +1,14 @@
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, ChevronRight, MessageCircle } from 'lucide-react';
+// Uncomment ArrowRight, MessageCircle, SITE_META, buildWhatsAppUrl, trackEvent when restoring category service CTAs:
+import { ArrowLeft, /* ArrowRight, */ ChevronRight /* , MessageCircle */ } from 'lucide-react';
 import {
   INSIGHT_CATEGORIES,
   getCategoryBySlug,
 } from '@/data/insightsMeta';
 import { getArticlesByCategory } from '@/data/articlesRegistry';
-import { SITE_META } from '@/data/portfolioData';
+// import { SITE_META } from '@/data/portfolioData';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
-import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
+// import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
 import { ArticleCard } from '@/components/insights/ArticleCard';
 import { NewsletterSection } from '@/components/insights/NewsletterSection';
 
@@ -44,10 +45,11 @@ export function CategoryPage() {
 
   const articles = getArticlesByCategory(category.slug);
   const otherCategories = INSIGHT_CATEGORIES.filter((c) => c.slug !== category.slug);
-  const whatsappUrl = buildWhatsAppUrl(
-    SITE_META.phoneHref,
-    `Hello John, I was reading your ${category.name} articles on Engineering Insights and would like to discuss a software project for my organisation.`
-  );
+  // Temporarily disabled commercial WhatsApp CTA:
+  // const whatsappUrl = buildWhatsAppUrl(
+  //   SITE_META.phoneHref,
+  //   `Hello John, I was reading your ${category.name} articles on Engineering Insights and would like to discuss a software project for my organisation.`
+  // );
 
   return (
     <div className="bg-slate-50 text-slate-900">
@@ -81,6 +83,7 @@ export function CategoryPage() {
             {category.intro}
           </p>
 
+          {/* Temporarily disabled commercial service & WhatsApp project CTAs:
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
               to={`/services/${category.relatedServiceSlug}/`}
@@ -100,6 +103,7 @@ export function CategoryPage() {
               Discuss on WhatsApp
             </a>
           </div>
+          */}
         </div>
       </header>
 

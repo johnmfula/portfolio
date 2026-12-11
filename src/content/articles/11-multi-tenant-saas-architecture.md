@@ -158,7 +158,10 @@ Instead, separate **global identity** from **tenant membership**:
 - `organisations` (tenants): Stores workspace metadata, billing tier, status, and isolation routing metadata.
 - `memberships`: Joins `user_id` and `organisation_id` with an organisation-specific role, invitation state, and permission overrides.
 
+<!-- Original line with commercial service link:
 When building external integrations and customer-facing endpoints around this model, our [API development and system integration services](/services/api-development-integration/) emphasize scoping API keys strictly to one organisation and a minimal set of permissions.
+-->
+When building external integrations and customer-facing endpoints around this model, robust API development and system integration practices emphasize scoping API keys strictly to one organisation and a minimal set of permissions.
 
 ## Noisy-Neighbour Mitigation and Runtime Isolation
 
@@ -181,7 +184,10 @@ This design ties naturally into **subscription and billing architecture**:
 - **Usage metering and seat enforcement:** Track billable metrics—active seats, monthly invoices, API calls, or storage gigabytes—through append-only usage events reconciled cleanly against your billing provider via idempotent webhooks.
 - **Grace periods and suspension states:** Model tenant lifecycle states (`trialing`, `active`, `past_due`, `suspended`, `archived`) carefully so overdue invoices gracefully restrict write actions or display banners before locking organisations out of historical compliance data.
 
+<!-- Original line with commercial service link:
 Organisations digitising recurring workflows often pair multi-tenant SaaS architecture with [automated operational pipelines](/services/business-software-automation/) for tenant provisioning, invoicing, and compliance notifications.
+-->
+Organisations digitising recurring workflows often pair multi-tenant SaaS architecture with automated operational pipelines for tenant provisioning, invoicing, and compliance notifications.
 
 ## Scalability, Advantages, and Limitations
 
@@ -189,4 +195,6 @@ Multi-tenant SaaS delivers compelling structural advantages: dramatically lower 
 
 Still, engineering teams should acknowledge its real limitations. Cross-tenant operational complexity increases testing requirements (automated test suites must explicitly assert that Tenant A cannot read, mutate, or infer Tenant B's records). Individual tenant data deletion, custom release schedules, and single-tenant point-in-time restores require deliberate tooling in pooled databases. And for highly regulated clients demanding dedicated encryption keys (BYOK) or strict physical isolation, a siloed database tier remains essential.
 
+<!-- Temporarily disabled commercial consultation CTA:
 If you are architecting a new SaaS product or refactoring a single-tenant application into a scalable multi-tenant platform, [schedule a consultation](/consultation/) to design your isolation strategy, security controls, and growth roadmap.
+-->

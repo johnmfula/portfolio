@@ -182,4 +182,7 @@ Automating all ten workflows at once rarely succeeds; phased rollout builds mome
 3. **Launch connected quick wins.** Start with two or three linked workflows—such as orders, invoicing, and purchase approvals—so staff feel immediate relief.
 4. **Keep data unified.** Choose modular architecture or API-ready platforms so future HR, inventory, and finance modules share one clean data foundation.
 
+<!-- Original line with commercial service & consultation links:
 Structured [custom business software and automation](/services/business-software-automation/) turns routine administration into a reliable platform for scale. If you want an objective review of which processes to prioritise first, [schedule a consultation](/consultation/) to map your roadmap.
+-->
+Structured custom business software and automation turns routine administration into a reliable platform for scale.

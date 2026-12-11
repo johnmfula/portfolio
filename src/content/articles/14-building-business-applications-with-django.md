@@ -540,4 +540,6 @@ Before deploying a Django business application to staff or customers, work throu
 - **Security Middleware Headers:** Keep `django.middleware.security.SecurityMiddleware` enabled at the top of `MIDDLEWARE`, and configure `SECURE_SSL_REDIRECT = True`, `SESSION_COOKIE_SECURE = True`, `CSRF_COOKIE_SECURE = True`, `SECURE_HSTS_SECONDS`, and `SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")` when terminating TLS at Nginx or a cloud load balancer.
 - **Automated Pre-Flight Checks and Backups:** Run `python manage.py check --deploy` in CI/CD pipelines so missing security settings fail the build before reaching production, and pair scheduled PostgreSQL logical/WAL backups with periodic restore drills so your inventory and financial history remain recoverable.
 
+<!-- Temporarily disabled commercial service & consultation CTA:
 If your organisation is planning a custom Python and Django portal, ERP module, or integrated backend API, explore our [Full-Stack Web Development](/services/web-development/) and [API Development & System Integration](/services/api-development-integration/) services, or [request an engineering consultation](/consultation/) to review your technical architecture.
+-->

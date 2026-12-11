@@ -99,10 +99,17 @@ export function SkillsSection() {
                     <Award className="h-6 w-6" aria-hidden="true" />
                   </div>
                 </div>
+                {/* Original copy with freelance wording:
                 <p className="mt-4 text-sm leading-relaxed text-ink-secondary">
                   Dedicated to mastering digital innovation, relational database design,
                   fintech integrations, and strategic problem-solving across enterprise
                   and freelance engagements.
+                </p>
+                */}
+                <p className="mt-4 text-sm leading-relaxed text-ink-secondary">
+                  Dedicated to mastering digital innovation, relational database design,
+                  fintech integrations, and strategic problem-solving across enterprise
+                  software systems.
                 </p>
               </div>
             </Reveal>

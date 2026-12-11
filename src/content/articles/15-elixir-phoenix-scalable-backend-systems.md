@@ -378,4 +378,6 @@ At the same time, you should weigh three honest limitations before choosing Elix
 2. **Smaller hiring pool:** Finding experienced Elixir engineers locally or regionally is harder than recruiting PHP/Laravel, Python/Django, or Node.js developers. Teams adopting Elixir should plan for onboarding and mentorship from experienced backend engineers.
 3. **Functional and OTP learning curve:** Engineers coming from object-oriented frameworks need time to internalise immutability, pattern matching, Ecto's explicitness, and supervision tree design. Once mastered, however, codebases tend to stay remarkably concise and stable over years of operation.
 
+<!-- Temporarily disabled commercial service & consultation CTA:
 If your organisation is evaluating Elixir and Phoenix for a fintech integration, concurrent API layer, or real-time platform, explore our [API Development & System Integration](/services/api-development-integration/) and [Full-Stack Web Development](/services/web-development/) capabilities, or [request an engineering consultation](/consultation/) to review your workload and architecture trade-offs.
+-->

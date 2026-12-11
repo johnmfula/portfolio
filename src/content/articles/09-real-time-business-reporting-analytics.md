@@ -165,10 +165,15 @@ Not every manager needs to log into a dashboard portal every morning to stay inf
 - A **weekly operational pack** delivered every Monday morning detailing ageing receivables, open purchase orders, and sales pipeline movement.
 - **Exception-driven notifications** dispatched immediately when high-priority thresholds are breached, such as an unscheduled stock adjustment or a failed payment settlement.
 
+<!-- Original line with commercial service link:
 By automating both compilation and delivery through [custom business software and automation](/services/business-software-automation/), leadership stays continuously aligned while analysts reclaim hours previously lost to repetitive reporting chores.
+-->
+By automating both compilation and delivery through custom business software and automation, leadership stays continuously aligned while analysts reclaim hours previously lost to repetitive reporting chores.
 
 ## Turning Data Into a Daily Competitive Advantage
 
 Real-time reporting is not reserved for multinational corporations with massive analytics teams. Any growing organisation with structured operational systems can establish clean data definitions, role-based dashboards, and automated executive digests in manageable phases—starting with the three or four numbers that matter most to cash flow and operations.
 
+<!-- Temporarily disabled commercial consultation CTA:
 If your leadership team is tired of waiting weeks for reconciled spreadsheets or navigating conflicting departmental figures, [request a consultation](/consultation/) to design a practical, trustworthy reporting and analytics architecture tailored to your business.
+-->

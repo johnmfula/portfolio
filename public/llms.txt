@@ -1,13 +1,20 @@
+<!-- Original commercial heading & intro:
 # John Mfula — Engineering Insights & Software Consultancy
 
 > Official portfolio and technical publication ("Engineering Insights") of John Mfula, Software Engineer & Technology Consultant based in Lusaka, Zambia, specialising in Custom Business Software Development, ERP, Inventory & Sales Management, HR & Payroll Automation, CRM, Workflow Automation, Fintech Integrations, and Scalable Software Architecture.
+-->
+# John Mfula — Portfolio & Engineering Insights
+
+> Official portfolio and technical publication ("Engineering Insights") of John Mfula, Full Stack Software Engineer based in Lusaka, Zambia, specialising in Custom Business Software Development, ERP, Inventory & Sales Management, HR & Payroll Automation, CRM, Workflow Automation, Fintech Integrations, and Scalable Software Architecture.
 
 ## Core Pages
 - [Home & Portfolio](https://johnmfula.com/)
 - [Engineering Insights Publication](https://johnmfula.com/insights/)
+<!-- Temporarily disabled commercial pages:
 - [Custom Business Software & Automation Service](https://johnmfula.com/services/business-software-automation/)
 - [Software Consultation, Project Brief Generator & Complexity Estimator](https://johnmfula.com/consultation/)
 - [Business Software Planning Checklist](https://johnmfula.com/resources/business-software-planning-checklist.html)
+-->
 - [Author Profile: John Mfula](https://johnmfula.com/author/john-mfula/)
 
 ## Categories
@@ -34,6 +41,7 @@
 14. [Building Business Applications with Django: A Practical Guide](https://johnmfula.com/insights/tutorials/building-business-applications-with-django/)
 15. [Using Elixir and Phoenix for Scalable Backend Systems](https://johnmfula.com/insights/tutorials/elixir-phoenix-scalable-backend-systems/)
 
+<!-- Temporarily disabled commercial Services list:
 ## Services
 - [Custom Business Software & Automation](https://johnmfula.com/services/business-software-automation/)
 - [Web Development](https://johnmfula.com/services/web-development/)
@@ -41,6 +49,7 @@
 - [API Development & Integration](https://johnmfula.com/services/api-development-integration/)
 - [Digital & SEO Marketing](https://johnmfula.com/services/digital-seo-marketing/)
 - [Academic Project Assistance](https://johnmfula.com/services/academic-project-assistance/)
+-->
 
 ## Direct Contact & Verified Profiles
 - **Email:** mfulajohn360@gmail.com

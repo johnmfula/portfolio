@@ -189,11 +189,17 @@ Moving to a business management system works best when approached methodically r
 1. **Document your top three operational bottlenecks**: Resist trying to fix everything simultaneously. Rank the workflows causing the most customer friction, cash leakage, or staff rework.
 2. **Clean your master data early**: Standardise customer names, supplier contacts, product SKUs, and pricing tiers before migrating into any new platform.
 3. **Involve frontline staff in requirements**: Storekeepers, cashiers, and accounts clerks know the edge cases that executives rarely see—and involving them early accelerates user adoption.
+<!-- Original line with commercial service link:
 4. **Choose architecture that fits how you operate**: Evaluate whether a configurable off-the-shelf tool or a tailored [Custom Business Software & Automation](/services/business-software-automation/) platform aligns better with your workflows, local payment integrations, and growth trajectory.
+-->
+4. **Choose architecture that fits how you operate**: Evaluate whether a configurable off-the-shelf tool or a tailored custom business software and automation platform aligns better with your workflows, local payment integrations, and growth trajectory.
 5. **Roll out in disciplined phases**: Launch core operational modules first, stabilise daily habits, and expand into secondary modules once the team is confident.
 
 ## Practical Conclusion
 
 Outgrowing spreadsheets and manual approvals is not a sign of failure—it is a natural milestone of a business that has succeeded enough to outpace its early tools. The risk lies in waiting until operational chaos slows down growth or damages customer trust.
 
+<!-- Original line with commercial consultation CTA:
 By spotting these seven signs early and evaluating your readiness objectively, you can transition to a unified business management system on your own terms. If you would like practical help assessing your workflows and identifying the right software path, [Request a Consultation](/consultation/) to review your organisation's requirements.
+-->
+By spotting these seven signs early and evaluating your readiness objectively, you can transition to a unified business management system on your own terms.

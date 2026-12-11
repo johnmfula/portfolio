@@ -57,6 +57,7 @@ export interface CertificationItem {
   provider: string;
   institution: string;
   description: string;
+  credentialUrl?: string;
 }
 
 export interface ProjectItem {
@@ -128,12 +129,17 @@ export const SITE_META = {
     github: 'https://github.com/johnmfula',
     credly: 'https://www.credly.com/users/john-mfula',
   },
+  // Original commercial footerTagline:
+  // footerTagline:
+  //   'Software Engineer · Full Stack Software Developer · Freelance Software Engineer · Custom Software Development · Software Consultant · SEO Specialist',
   footerTagline:
-    'Software Engineer · Full Stack Software Developer · Freelance Software Engineer · Custom Software Development · Software Consultant · SEO Specialist',
+    'Software Engineer · Full Stack Software Developer · Fintech Systems & API Architecture · Database Designer',
 };
 
 export const HERO_CONTENT = {
-  eyebrow: 'Full Stack Software Engineer & Fintech Systems Consultant',
+  // Original commercial eyebrow:
+  // eyebrow: 'Full Stack Software Engineer & Fintech Systems Consultant',
+  eyebrow: 'Full Stack Software Engineer & Fintech Systems Architect',
   headlineLead: 'Engineering resilient software,',
   headlineAccent: 'fintech platforms & APIs.',
   leadParagraph:
@@ -148,7 +154,8 @@ export const HERO_CONTENT = {
   stats: [
     { value: '25+', numericValue: 25, suffix: '+', label: 'Projects Completed' },
     { value: '6+', numericValue: 6, suffix: '+', label: 'Years Experience' },
-    { value: '15+', numericValue: 15, suffix: '+', label: 'Happy Clients' },
+    // Temporarily disabled commercial stat:
+    // { value: '15+', numericValue: 15, suffix: '+', label: 'Happy Clients' },
   ] satisfies StatItem[],
 };
 
@@ -156,11 +163,15 @@ export const ABOUT_CONTENT = {
   heading: "Hi, I'm John Mfula",
   subtitle: 'Full Stack Software Developer & Database Designer',
   paragraphs: [
-    'I am a results-driven Full Stack Software Engineer and software consultant focused on building scalable, secure, and high-performance digital products. I specialize in custom software development, web and mobile applications, APIs, and fintech platforms, with proven experience delivering high-impact solutions in the financial and banking sectors.',
+    // Original commercial paragraph 1:
+    // 'I am a results-driven Full Stack Software Engineer and software consultant focused on building scalable, secure, and high-performance digital products. I specialize in custom software development, web and mobile applications, APIs, and fintech platforms, with proven experience delivering high-impact solutions in the financial and banking sectors.',
+    'I am a results-driven Full Stack Software Engineer focused on building scalable, secure, and high-performance digital products. I specialize in custom software development, web and mobile applications, APIs, and fintech platforms, with proven experience delivering high-impact solutions in the financial and banking sectors.',
     'My work spans fund management, loan management, brokerage trading, and payment systems, including automated POS settlement, NFS switch integrations, bulk account onboarding, and secure interbank and mobile money transactions. I bring deep expertise in fintech system integration, automation, payment infrastructure, and core banking systems.',
     'Beyond coding, I focus on solving real business problems—designing systems that are maintainable, scalable, and built for growth. From backend architecture and relational database design to clean user interfaces and mobile experiences, I work across the entire product lifecycle.',
     'What sets me apart is a product-focused mindset. I consider scalability, security, performance, and user experience from day one. Having grown from junior to senior engineering roles while collaborating with teams and supporting large production systems, I build software designed for long-term reliability.',
-    'I enjoy working closely with clients and teams, communicating clearly, and continuously learning to stay effective in a fast-moving technology landscape. Whether you need a hands-on software engineer or an experienced software consultant, my goal is straightforward: build software that works reliably, scales efficiently, and delivers real value.',
+    // Original commercial paragraph 5:
+    // 'I enjoy working closely with clients and teams, communicating clearly, and continuously learning to stay effective in a fast-moving technology landscape. Whether you need a hands-on software engineer or an experienced software consultant, my goal is straightforward: build software that works reliably, scales efficiently, and delivers real value.',
+    'I enjoy working closely with engineering teams and stakeholders, communicating clearly, and continuously learning to stay effective in a fast-moving technology landscape. My goal is straightforward: build software that works reliably, scales efficiently, and delivers real value.',
   ],
   quote:
     'Great design comes from understanding users, applying empathy, and evolving through continuous feedback and real-world use.',
@@ -315,7 +326,7 @@ export const EDUCATION_LIST: EducationItem[] = [
     period: '2017 – 2019',
     degree: 'Diploma in Computer Science',
     institution: 'Evelyn Hone College',
-    honor: 'Second Best Student – Merit',
+    honor: 'Merit',
     description:
       'Built a strong foundation in software development, computer systems, C++, HTML, CSS, JavaScript, PHP, MySQL, C#, databases, systems analysis, and information technology—combining theory with hands-on practical engineering.',
   },
@@ -329,6 +340,7 @@ export const CERTIFICATIONS_LIST: CertificationItem[] = [
     institution: 'Evelyn Hone College of Applied Arts and Commerce',
     description:
       'Configured switches and routers, designed IP addressing and subnetting schemes, implemented network connectivity and monitoring tools, and applied TCP/IP networking models and foundational security practices through hands-on labs.',
+    credentialUrl: SITE_META.social.credly,
   },
   {
     year: '2019',
@@ -337,6 +349,7 @@ export const CERTIFICATIONS_LIST: CertificationItem[] = [
     institution: 'Evelyn Hone College of Applied Arts and Commerce',
     description:
       'Gained comprehensive practical foundations in computer hardware, operating systems, mobile devices, networking, and enterprise IT troubleshooting and support.',
+    credentialUrl: SITE_META.social.credly,
   },
 ];
 
@@ -842,7 +855,8 @@ export const SERVICES_LIST: ServiceItem[] = [
 export const NAV_LINKS = [
   { id: 'hero', label: 'Home', to: '/' },
   { id: 'about', label: 'About', to: null },
-  { id: 'services', label: 'Services', to: null },
+  // Temporarily disabled commercial Services navigation link:
+  // { id: 'services', label: 'Services', to: null },
   { id: 'projects', label: 'Projects', to: null },
   { id: 'insights', label: 'Engineering Insights', to: '/insights/' },
   { id: 'contact', label: 'Contact', to: null },

@@ -5,7 +5,8 @@ import { AboutSection } from '@/components/sections/AboutSection';
 import { SkillsSection } from '@/components/sections/SkillsSection';
 import { ExperienceSection } from '@/components/sections/ExperienceSection';
 import { ProjectsSection } from '@/components/sections/ProjectsSection';
-import { ServicesSection } from '@/components/sections/ServicesSection';
+// Temporarily disabled commercial services section:
+// import { ServicesSection } from '@/components/sections/ServicesSection';
 import { LatestInsightsSection } from '@/components/sections/LatestInsightsSection';
 import { ContactSection } from '@/components/sections/ContactSection';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
@@ -16,9 +17,13 @@ export function HomePage() {
   const navigate = useNavigate();
 
   useDocumentMeta({
-    title: 'John Mfula | Full Stack Software Engineer & Fintech Consultant',
+    // Original commercial title & description:
+    // title: 'John Mfula | Full Stack Software Engineer & Fintech Consultant',
+    // description:
+    //   'John Mfula is a results-driven Full Stack Software Engineer and software consultant based in Lusaka, Zambia, specializing in custom business software, ERP systems, web and mobile applications, APIs, payment infrastructure, and fintech platforms.',
+    title: 'John Mfula | Full Stack Software Engineer',
     description:
-      'John Mfula is a results-driven Full Stack Software Engineer and software consultant based in Lusaka, Zambia, specializing in custom business software, ERP systems, web and mobile applications, APIs, payment infrastructure, and fintech platforms.',
+      'John Mfula is a results-driven Full Stack Software Engineer based in Lusaka, Zambia, specializing in custom business software, ERP systems, web and mobile applications, APIs, payment infrastructure, and fintech platforms.',
     canonicalPath: '/',
   });
 
@@ -40,7 +45,9 @@ export function HomePage() {
       <SkillsSection />
       <ExperienceSection />
       <ProjectsSection />
+      {/* Temporarily disabled commercial services section:
       <ServicesSection />
+      */}
       <LatestInsightsSection />
       <ContactSection />
     </>

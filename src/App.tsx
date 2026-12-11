@@ -13,9 +13,10 @@ const CategoryPage = lazy(() =>
 const ArticlePage = lazy(() =>
   import('@/pages/ArticlePage').then((m) => ({ default: m.ArticlePage }))
 );
-const ConsultationPage = lazy(() =>
-  import('@/pages/ConsultationPage').then((m) => ({ default: m.ConsultationPage }))
-);
+// Temporarily disabled commercial/consultancy routes:
+// const ConsultationPage = lazy(() =>
+//   import('@/pages/ConsultationPage').then((m) => ({ default: m.ConsultationPage }))
+// );
 const AuthorPage = lazy(() =>
   import('@/pages/AuthorPage').then((m) => ({ default: m.AuthorPage }))
 );
@@ -25,9 +26,9 @@ const PrivacyPolicyPage = lazy(() =>
 const ProjectDetailPage = lazy(() =>
   import('@/pages/ProjectDetailPage').then((m) => ({ default: m.ProjectDetailPage }))
 );
-const ServiceDetailPage = lazy(() =>
-  import('@/pages/ServiceDetailPage').then((m) => ({ default: m.ServiceDetailPage }))
-);
+// const ServiceDetailPage = lazy(() =>
+//   import('@/pages/ServiceDetailPage').then((m) => ({ default: m.ServiceDetailPage }))
+// );
 const NotFoundPage = lazy(() =>
   import('@/pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
 );
@@ -86,16 +87,20 @@ export function App() {
               <Route path="/insights/:categorySlug/:slug/" element={<ArticlePage />} />
 
               {/* Commercial Conversion & Author Routes */}
+              {/* Temporarily disabled commercial consultation routes:
               <Route path="/consultation" element={<ConsultationPage />} />
               <Route path="/consultation/" element={<ConsultationPage />} />
+              */}
               <Route path="/author/john-mfula" element={<AuthorPage />} />
               <Route path="/author/john-mfula/" element={<AuthorPage />} />
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
               <Route path="/privacy-policy/" element={<PrivacyPolicyPage />} />
 
-              {/* Services & Portfolio Projects */}
+              {/* Portfolio Projects (Services routes temporarily disabled) */}
+              {/*
               <Route path="/services/:slug" element={<ServiceDetailPage />} />
               <Route path="/services/:slug/" element={<ServiceDetailPage />} />
+              */}
               <Route path="/projects/:slug" element={<ProjectDetailPage />} />
               <Route path="/projects/:slug/" element={<ProjectDetailPage />} />
 

@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
-import { Link } from 'react-router-dom';
+// Uncomment Link and SERVICES_LIST when restoring Consultation Hub shortcut & Service Area dropdown:
+// import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   BadgeCheck,
@@ -14,7 +15,7 @@ import {
   Phone,
   Send,
 } from 'lucide-react';
-import { SERVICES_LIST, SITE_META } from '@/data/portfolioData';
+import { /* SERVICES_LIST, */ SITE_META } from '@/data/portfolioData';
 import { buildWhatsAppUrl, trackEvent } from '@/utils/analytics';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Reveal } from '@/components/ui/Reveal';
@@ -64,7 +65,8 @@ export function ContactSection() {
     return [
       `Name: ${form.name.trim()}`,
       `Email: ${form.email.trim()}`,
-      `Service Area: ${form.service}`,
+      // Temporarily disabled commercial service field:
+      // `Service Area: ${form.service}`,
       ...(form.subject.trim() ? [`Subject: ${form.subject.trim()}`] : []),
       '',
       form.message.trim(),
@@ -81,7 +83,8 @@ export function ContactSection() {
 
     if (!trimmedName || !trimmedEmail || !trimmedMessage) {
       setStatus('error');
-      setFeedback('Please fill in your name, email address, and project message.');
+      // Original: setFeedback('Please fill in your name, email address, and project message.');
+      setFeedback('Please fill in your name, email address, and message.');
       return;
     }
 
@@ -94,7 +97,8 @@ export function ContactSection() {
     const payload = {
       subject: trimmedSubject
         ? `Portfolio Website — ${trimmedSubject}`
-        : `Portfolio Website — ${form.service}`,
+        // Original: : `Portfolio Website — ${form.service}`,
+        : 'Portfolio Website — General Contact',
       from: trimmedEmail,
       to: EMAIL_RECIPIENT,
       senders_name: trimmedName,
@@ -149,25 +153,36 @@ export function ContactSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Get in Touch"
-          title="Let's Discuss Your Next Project"
-          description="Have a custom software project, fintech integration, mobile app, or technical challenge in mind? Reach out directly or compose a structured inquiry below."
+          // Original commercial heading & description:
+          // title="Let's Discuss Your Next Project"
+          // description="Have a custom software project, fintech integration, mobile app, or technical challenge in mind? Reach out directly or compose a structured inquiry below."
+          title="Connect Directly"
+          description="Reach out directly via email, phone, or social channels, or send a message using the form below."
         />
 
         <div className="mt-12 grid gap-8 lg:grid-cols-12">
           {/* Left: Direct Contact Channels */}
           <Reveal className="space-y-5 lg:col-span-5">
             <div className="glass-panel rounded-2xl p-6 sm:p-7">
+              {/* Temporarily disabled commercial availability pill:
               <div className="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
                 <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
                 {SITE_META.availability}
               </div>
+              */}
 
-              <h3 className="mt-4 font-display text-2xl font-bold text-ink">
+              <h3 className="font-display text-2xl font-bold text-ink">
                 Direct Contact
               </h3>
+              {/* Original commercial availability text:
               <p className="mt-2 text-sm leading-relaxed text-ink-muted">
                 Available for freelance engagements, software consultancy, full-stack
                 product builds, and academic project mentorship.
+              </p>
+              */}
+              <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+                Feel free to connect regarding software engineering, technical articles,
+                or professional networking.
               </p>
 
               <div className="mt-6 space-y-3.5">
@@ -239,7 +254,9 @@ export function ContactSection() {
                 <a
                   href={buildWhatsAppUrl(
                     SITE_META.phoneHref,
-                    'Hello John, I visited johnmfula.com and would like to discuss a software development or automation project.'
+                    // Original commercial message:
+                    // 'Hello John, I visited johnmfula.com and would like to discuss a software development or automation project.'
+                    'Hello John, I visited johnmfula.com and would like to connect.'
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -262,7 +279,7 @@ export function ContactSection() {
                   <ArrowRight className="h-4 w-4 text-emerald-300" aria-hidden="true" />
                 </a>
 
-                {/* Consultation Hub Shortcut */}
+                {/* Consultation Hub Shortcut — temporarily disabled commercial link
                 <Link
                   to="/consultation/"
                   onClick={() =>
@@ -280,6 +297,7 @@ export function ContactSection() {
                   </span>
                   <ArrowRight className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
                 </Link>
+                */}
 
                 {/* Location */}
                 <div className="flex items-center gap-3.5 rounded-xl border border-white/10 bg-white/[0.03] p-4">
@@ -344,14 +362,22 @@ export function ContactSection() {
             </div>
           </Reveal>
 
-          {/* Right: Static-Compatible Project Inquiry Form */}
+          {/* Right: Static-Compatible Contact Form */}
           <Reveal delay={0.08} className="lg:col-span-7">
             <div className="glass-panel rounded-2xl p-6 sm:p-8">
+              {/* Original commercial form heading:
               <h3 className="font-display text-xl font-bold text-ink">
                 Send a Project Inquiry
               </h3>
               <p className="mt-1.5 text-sm text-ink-muted">
                 Share a quick overview of your project, timeline, or question.
+              </p>
+              */}
+              <h3 className="font-display text-xl font-bold text-ink">
+                Send a Message
+              </h3>
+              <p className="mt-1.5 text-sm text-ink-muted">
+                Have a question or want to connect? Send a message below.
               </p>
 
               <form onSubmit={handleSubmit} className="mt-6 space-y-5" noValidate>
@@ -396,7 +422,9 @@ export function ContactSection() {
                   </div>
                 </div>
 
-                <div className="grid gap-5 sm:grid-cols-2">
+                {/* Original 2-column grid with Service Area dropdown: <div className="grid gap-5 sm:grid-cols-2"> */}
+                <div>
+                  {/* Temporarily disabled commercial Service Area dropdown:
                   <div>
                     <label
                       htmlFor="contact-service"
@@ -421,6 +449,7 @@ export function ContactSection() {
                       </option>
                     </select>
                   </div>
+                  */}
                   <div>
                     <label
                       htmlFor="contact-subject"
@@ -434,7 +463,8 @@ export function ContactSection() {
                       type="text"
                       value={form.subject}
                       onChange={(e) => setForm({ ...form, subject: e.target.value })}
-                      placeholder="e.g., Payment API Integration"
+                      // Original placeholder: placeholder="e.g., Payment API Integration"
+                      placeholder="e.g., Technical question or networking"
                       className="mt-2 w-full rounded-xl border border-white/12 bg-canvas/80 px-4 py-3 text-sm text-ink placeholder:text-ink-muted/60 transition focus:border-accent focus:outline-none"
                     />
                   </div>
@@ -445,7 +475,8 @@ export function ContactSection() {
                     htmlFor="contact-message"
                     className="block text-xs font-semibold tracking-wide text-ink-secondary uppercase"
                   >
-                    Project Details <span className="text-accent">*</span>
+                    {/* Original label: Project Details */}
+                    Message <span className="text-accent">*</span>
                   </label>
                   <textarea
                     id="contact-message"
@@ -454,7 +485,8 @@ export function ContactSection() {
                     required
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
-                    placeholder="Tell me about what you're building, key requirements, and your ideal timeline..."
+                    // Original placeholder: placeholder="Tell me about what you're building, key requirements, and your ideal timeline..."
+                    placeholder="Write your message here..."
                     className="mt-2 w-full resize-y rounded-xl border border-white/12 bg-canvas/80 px-4 py-3 text-sm text-ink placeholder:text-ink-muted/60 transition focus:border-accent focus:outline-none"
                   />
                 </div>
@@ -492,12 +524,14 @@ export function ContactSection() {
                       {copiedField === 'draft' ? (
                         <>
                           <Check className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
-                          Brief Copied
+                          {/* Original: Brief Copied */}
+                          Message Copied
                         </>
                       ) : (
                         <>
                           <Copy className="h-3.5 w-3.5" aria-hidden="true" />
-                          Copy Brief
+                          {/* Original: Copy Brief */}
+                          Copy Message
                         </>
                       )}
                     </button>

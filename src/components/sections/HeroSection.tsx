@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import {
-  ArrowRight,
+  // Uncomment ArrowRight when restoring "Work with John" CTA:
+  // ArrowRight,
   Code2,
   MapPin,
   Smartphone,
@@ -47,11 +48,14 @@ export function HeroSection() {
               transition={{ duration: 0.4 }}
               className="inline-flex flex-wrap items-center gap-2.5 rounded-full border border-accent/25 bg-accent/10 px-3.5 py-1.5 text-xs font-medium text-accent"
             >
+              {/* Temporarily disabled commercial availability indicator:
               <span className="relative flex h-2 w-2" aria-hidden="true">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
               </span>
               <span>{SITE_META.availability}</span>
+              */}
+              <span>{SITE_META.role}</span>
               <span className="text-accent/40" aria-hidden="true">
                 •
               </span>
@@ -98,6 +102,7 @@ export function HeroSection() {
               transition={{ duration: 0.48, delay: 0.22 }}
               className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center"
             >
+              {/* Temporarily disabled commercial "Work with John" CTA:
               <button
                 type="button"
                 onClick={() => scrollToSection('contact')}
@@ -106,6 +111,7 @@ export function HeroSection() {
                 Work with John
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
+              */}
               <button
                 type="button"
                 onClick={() => scrollToSection('projects')}
@@ -115,12 +121,12 @@ export function HeroSection() {
               </button>
             </motion.div>
 
-            {/* Genuine Key Metrics */}
+            {/* Genuine Key Metrics (original 3-column class when Happy Clients stat is enabled: max-w-xl grid-cols-3) */}
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.28 }}
-              className="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-white/10 pt-8 sm:gap-8"
+              className="mt-10 grid max-w-md grid-cols-2 gap-4 border-t border-white/10 pt-8 sm:gap-8"
             >
               {HERO_CONTENT.stats.map((stat) => (
                 <div key={stat.label}>

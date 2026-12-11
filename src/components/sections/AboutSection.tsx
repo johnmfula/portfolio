@@ -1,5 +1,6 @@
 import {
-  ArrowRight,
+  // Uncomment ArrowRight and scrollToSection when restoring Collaboration CTA Strip:
+  // ArrowRight,
   Database,
   Linkedin,
   Mail,
@@ -12,7 +13,7 @@ import {
 import { ABOUT_CONTENT, SITE_META } from '@/data/portfolioData';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Reveal } from '@/components/ui/Reveal';
-import { scrollToSection } from '@/utils/scroll';
+// import { scrollToSection } from '@/utils/scroll';
 
 const expertiseIconMap = {
   smartphone: Smartphone,
@@ -58,6 +59,7 @@ export function AboutSection() {
                   </span>
                   <span className="font-medium text-ink">{SITE_META.location}</span>
                 </div>
+                {/* Temporarily disabled commercial availability row:
                 <div className="flex items-center justify-between text-ink-secondary">
                   <span className="text-ink-muted">Status</span>
                   <span className="inline-flex items-center gap-2 font-medium text-accent">
@@ -65,6 +67,7 @@ export function AboutSection() {
                     {SITE_META.availability}
                   </span>
                 </div>
+                */}
                 <div className="flex items-center justify-between text-ink-secondary">
                   <span className="text-ink-muted">Focus</span>
                   <span className="font-medium text-ink">Full-Stack &amp; Fintech</span>
@@ -137,7 +140,7 @@ export function AboutSection() {
               </blockquote>
             </Reveal>
 
-            {/* Collaboration CTA Strip */}
+            {/* Collaboration CTA Strip — temporarily disabled commercial CTA
             <Reveal delay={0.12}>
               <div className="glass-panel flex flex-col items-start justify-between gap-6 rounded-2xl p-6 sm:flex-row sm:items-center sm:p-8">
                 <div className="max-w-lg">
@@ -167,6 +170,7 @@ export function AboutSection() {
                 </div>
               </div>
             </Reveal>
+            */}
           </div>
         </div>
       </div>
